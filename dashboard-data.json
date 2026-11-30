@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:24:43+08:00",
+  "generated_at": "2026-11-30T10:44:46+08:00",
   "site_url": "https://www.linkcrux.com/",
   "search_incidents": [
     {
@@ -20,19 +20,19 @@
       "id": "google_click_loss",
       "source": "gsc",
       "priority": "P1",
-      "status": "open",
+      "status": "needs_recheck",
       "started_on": "2026-11-17",
       "data_through": "2026-11-23",
-      "title": "谷歌点击下降集中在桌面端",
+      "title": "谷歌曝光继续增长，点击持平",
       "period": "2026-11-17—2026-11-23 对比 2026-11-10—2026-11-16",
-      "fact": "曝光180→389、点击25→12，点击率13.9%→3.1%。桌面端点击24→12，首页18→11。按太平洋时间统计。",
-      "action": "先核对桌面端首页及产品页的排名、查询和搜索摘要，再复查下一完整周。",
-      "next_verification": "同设备、页面和查询的点击、曝光及点击率。"
+      "fact": "太平洋时间 11/21–27 对比 11/14–20，曝光 203→981，点击 14→14，点击率 6.90%→1.43%。此前11/17–23对比11/10–16，点击25→12，桌面端24→12。",
+      "action": "逐一核对带来新增曝光的页面和查询，优先复查高曝光低点击页面的标题、摘要及落地互动。",
+      "next_verification": "同设备、页面与查询的曝光、点击率、排名及GA4真实互动。"
     }
   ],
   "time_policy": {
     "timezone": "Asia/Shanghai",
-    "statistics_through": "2026-11-25",
+    "statistics_through": "2026-11-29",
     "default_period": 7,
     "rolling_days": [
       7,
@@ -281,76 +281,71 @@
         "organic_engagement_rate": 0.7543859649122807
       },
       "previous": {
-        "start": "2026-10-27",
-        "end": "2026-11-09",
+        "start": "2026-11-02",
+        "end": "2026-11-15",
         "days": 14,
-        "daily_pv": 134.14285714285714,
-        "daily_uv": 56.142857142857146,
-        "daily_new_users": 47.857142857142854,
-        "organic_sessions": 259,
-        "daily_organic_sessions": 18.5,
-        "organic_engagement_rate": 0.6563706563706564
+        "daily_pv": 227.5,
+        "daily_uv": 60.642857142857146,
+        "daily_new_users": 51.5,
+        "organic_sessions": 263,
+        "daily_organic_sessions": 18.785714285714285,
+        "organic_engagement_rate": 0.6539923954372624
       },
       "current": {
-        "start": "2026-11-10",
-        "end": "2026-11-23",
+        "start": "2026-11-16",
+        "end": "2026-11-29",
         "days": 14,
-        "daily_pv": 253.0,
-        "daily_uv": 47.285714285714285,
-        "daily_new_users": 36.857142857142854,
-        "organic_sessions": 268,
-        "daily_organic_sessions": 19.142857142857142,
-        "organic_engagement_rate": 0.6753731343283582
+        "daily_pv": 145.35714285714286,
+        "daily_uv": 44.57142857142857,
+        "daily_new_users": 36.642857142857146,
+        "organic_sessions": 197,
+        "daily_organic_sessions": 14.071428571428571,
+        "organic_engagement_rate": 0.6751269035532995
       },
       "includes_known_activity_date": "2026-11-03",
-      "activity_note": "前期10/27—11/9含11/3、11/4活动访问，本期11/10—23含11/10集中PV。全量同长对比，不能独立归因于博客。",
+      "activity_note": "前期11/02–15含已知11/03直播活动和11/10的980 PV。两段各14个完整自然日，按原始全量计算。",
       "source": "official_browser_export",
-      "captured_at": "2026-11-24T01:38:17.003Z"
+      "captured_at": "2026-11-30T10:36:19.015+08:00"
     },
     "latest_day_review": {
-      "date": "2026-11-22",
-      "pv": 125,
-      "uv": 53,
-      "new_users": 50,
-      "recruitment_pv": 4,
-      "recruitment_active_users": 3,
-      "contact_page_pv": 2,
-      "contact_page_active_users": 2,
-      "blog_pv": 3,
-      "blog_article_pv": 3,
-      "blog_article_count": 1,
-      "business_pages_pv": 75,
-      "page_rows": 18,
+      "date": "2026-11-29",
+      "pv": 17,
+      "uv": 18,
+      "new_users": 17,
+      "recruitment_pv": 1,
+      "recruitment_active_users": 1,
+      "contact_page_pv": 0,
+      "blog_pv": 0,
+      "blog_article_pv": 0,
+      "blog_article_count": 0,
+      "business_pages_pv": 1,
+      "page_rows": 5,
       "source": "GA4 official page-path, landing-page and events interface plus verified daily export",
-      "captured_at": "2026-11-23T02:12:45.400Z",
-      "page_captured_at": "2026-11-23T02:13:33.025Z",
-      "landing_captured_at": "2026-11-23T02:14:49.052Z",
-      "landing_sessions_total_ui": 58,
-      "landing_sessions_row_sum": 61,
-      "blog_landing_sessions": 2,
-      "blog_landing_pages": 1,
-      "recruitment_landing_sessions": 2,
-      "source_medium_rows": 6,
+      "captured_at": "2026-11-30T10:36:19.015+08:00",
+      "page_captured_at": "2026-11-30T10:42:00.430+08:00",
+      "landing_captured_at": "2026-11-30T10:42:20.624+08:00",
+      "events_captured_at": "2026-11-30T10:42:57.095+08:00",
+      "landing_sessions_total_ui": 18,
+      "landing_sessions_row_sum": 18,
+      "blog_landing_sessions": 0,
+      "blog_landing_pages": 0,
+      "recruitment_landing_sessions": 1,
       "event_names_observed": [
+        "first_visit",
         "page_view",
         "session_start",
-        "first_visit",
-        "scroll",
-        "click",
         "user_engagement",
-        "苏州917"
+        "scroll"
       ],
-      "form_start_count": 0,
-      "form_start_total_users": 0,
       "submit_success_event_observed": false,
-      "note": "18页面PV125与日表一致。博客3PV/1篇，2次着陆会话；页面活跃用户不相加作全站UV。7事件表未列form_start或成功提交，不能判断实际线索为零。着陆页控制58会话、行合计61分别归档，不强行与来源日行61或session_start事件58对平。"
+      "note": "5个网页合计17次浏览，首页12次、产品页1次、招聘页1次。6个落地项合计18次会话。5类事件未列咨询提交成功，实际线索仍以线索档案为准。"
     },
     "growth_diagnosis": {
-      "reviewed_on": "2026-11-26",
-      "ga4_through": "2026-11-25",
-      "gsc_through": "2026-11-23",
+      "reviewed_on": "2026-11-30",
+      "ga4_through": "2026-11-29",
+      "gsc_through": "2026-11-27",
       "leads_through": "2026-11-18",
-      "summary": "GA4 及谷歌趋势沿用 11/26 复盘。百度 PC 11/28 恢复单日曝光，11/29 再次双零。",
+      "summary": "官网访客与自然搜索环比下降，百度到站降幅最大。谷歌搜索曝光增长，但点击仍是14次。",
       "boundaries": [
         "这是有日期的固定复盘，独立于全局筛选；新数据需重新计算并审核结论，不能只更新复盘日期。",
         "不把滚动14天连续观测当多份独立样本；以非重叠完整7天与14天确认变化。",
@@ -359,43 +354,43 @@
       "items": [
         {
           "id": "acquisition",
-          "topic": "拉新增加，自然搜索回落",
-          "period": "11/19–25 对比 11/12–18",
-          "fact": "日均访客 43.6→47.0（+7.9%），日均新访客 32.7→39.0（+19.2%），自然会话 140→101（-27.9%）。14 天对比（11/12–25 对比 10/29–11/11）自然会话 278→241，互动率 65.8%→68.0%，日均新访客 50.8→35.9。",
-          "interpretation": "近7天拉新回升，自然搜索在7天和14天对比均下降。",
-          "hypothesis": "平台和落地页构成变化仍需核对。",
-          "action": "继续追踪百度品牌词、自然会话和业务落地页访问。",
-          "validation": "下一个完整 7 天的日均新访客、自然会话与业务落地互动。"
+          "topic": "访客减少，自然搜索回落",
+          "period": "11/23–29 对比 11/16–22",
+          "fact": "日均访客 49.7→39.4（-20.7%），日均新访客 40.3→33.0（-18.1%），自然搜索会话 139→58（-58.3%），自然互动率 70.5%→60.3%。相邻两个完整14天自然会话 263→197。",
+          "interpretation": "两种周期内自然搜索会话均回落。11/28 和 11/29 各只有1次自然搜索会话。",
+          "hypothesis": "搜索入口变化和周末访问结构的影响待核。",
+          "action": "先对比两周各搜索来源的自然会话和主要落地页，再检查周末波动。",
+          "validation": "同星期的业务落地互动、自然搜索会话及新用户。"
         },
         {
           "id": "search_platforms",
-          "topic": "百度和谷歌到站减少",
-          "period": "11/19–25 对比 11/12–18",
-          "fact": "百度到站 55→33，谷歌 37→22，必应 43→45。必应最新单日 8 次到站含 7 次引荐。 百度、谷歌、必应互动会话分别为33→23、24→12、36→31。",
-          "interpretation": "百度和谷歌到站减少，必应综合到站小幅增加。",
-          "hypothesis": "百度品牌可见度下降仍需按抓取日志与词表验证。",
-          "action": "优先核对百度品牌搜索及官网常规抓取。",
-          "validation": "各平台自然到站和引荐会话，百度 PC 展现、点击与实际抓取日志。"
+          "topic": "百度到站下滑最多",
+          "period": "11/23–29 对比 11/16–22",
+          "fact": "百度到站 63→5、谷歌 19→26、必应 53→23。百度58次净减中，自然会话由59降至4。必应本期23次含20次引荐。",
+          "interpretation": "百度和必应到站减少，谷歌到站增加。来源平台含自然与引荐。",
+          "hypothesis": "百度搜索可见度下降与到站同期发生，具体入口、设备和抓取原因仍待核。",
+          "action": "优先核对百度官网首页、博客抓取和品牌词表现，并看必应自然与引荐各自的变化。",
+          "validation": "官方曝光和点击、GA4 来源会话与落地页，百度 URL 级索引和蜘蛛请求。"
         },
         {
           "id": "google",
-          "topic": "谷歌点击下降集中在桌面端",
+          "topic": "谷歌曝光继续增长，点击持平",
           "period": "2026-11-17—2026-11-23 对比 2026-11-10—2026-11-16",
-          "fact": "曝光180→389、点击25→12，点击率13.9%→3.1%。桌面端点击24→12，首页18→11。按太平洋时间统计。",
-          "interpretation": "设备表中13次净减有12次在桌面端。网页表首页少7次，两维度分别统计。",
-          "hypothesis": "可见查询只覆盖前周9/25、本周10/12次点击，剩余查询未知。排名与结果摘要的影响还需交叉验证。",
-          "action": "先核对桌面端首页及产品页的排名、查询和搜索摘要，再复查下一完整周。",
-          "validation": "同设备、页面和查询的点击、曝光及点击率。"
+          "fact": "太平洋时间 11/21–27 对比 11/14–20，曝光 203→981，点击 14→14，点击率 6.90%→1.43%。此前11/17–23对比11/10–16，点击25→12，桌面端24→12。",
+          "interpretation": "最新两周点击持平，曝光增量的点击率仍偏低。桌面端损失仅对应早期对比。",
+          "hypothesis": "新增曝光对应的查询意图、页面、排名及设备仍须按最新同长周期拆分。",
+          "action": "逐一核对带来新增曝光的页面和查询，优先复查高曝光低点击页面的标题、摘要及落地互动。",
+          "validation": "同设备、页面与查询的曝光、点击率、排名及GA4真实互动。"
         },
         {
           "id": "pageviews",
-          "topic": "PV不代表拉新",
-          "period": "11/19–25 对比 11/12–18",
-          "fact": "日均 PV 211→135.3（-35.9%），日均访客 +7.9%。11/25 为 152 PV，11/24 为 76 PV。",
-          "interpretation": "14天前期11/10单日980 PV，占前期34.1%，本期最高为11/12的406 PV。单日集中会影响合计，业务与招聘结构仍沿用11/22真实观察。",
-          "hypothesis": "11/3活动在14天前期，浏览结构和活动后续影响待核对。",
-          "action": "下次读取业务页与招聘页的页面明细。",
-          "validation": "页面分布、每位活跃用户浏览量、业务页互动。"
+          "topic": "周末低流量拉低日均",
+          "period": "11/23–29 对比 11/16–22",
+          "fact": "日均浏览量 203.3→87.4。11/28、29 分别20及17 PV，两天日UV均18。11/29 的17 PV里首页12次、产品1次、招聘1次，事件表未见咨询提交成功。",
+          "interpretation": "本期浏览回落同时伴随访客减少。14天前期11/10单日980 PV，占前期3185 PV的30.8%，含活动期基数。",
+          "hypothesis": "周末效应、业务入口曝光与互动变化仍需逐渠道验证。",
+          "action": "看同星期的业务落地页和招聘访问，核对真实咨询成功事件与CRM。",
+          "validation": "业务页落地及互动、分星期访客与浏览、真实提交回执和长期线索。"
         },
         {
           "id": "content_conversion",
@@ -431,15 +426,14 @@
       "mode": "official_browser_export",
       "unit": "sessions",
       "sync_status": {
-        "status": "failed",
-        "checked_at": "2026-11-30T10:24:07+08:00",
-        "last_successful_capture_at": "2026-11-26T10:02:11.426+08:00",
+        "status": "success",
+        "checked_at": "2026-11-30T10:37:46+08:00",
+        "last_successful_capture_at": "2026-11-30T10:36:54.919+08:00",
         "target_date": "2026-11-29",
-        "failure_kind": "browser_interrupted",
-        "data_through": "2026-11-25"
+        "data_through": "2026-11-29"
       },
       "data_start": "2026-09-15",
-      "data_end": "2026-11-25",
+      "data_end": "2026-11-29",
       "platforms": [
         {
           "id": "baidu",
@@ -4284,7 +4278,219 @@
               "referral_sessions": 3
             },
             "other": {
-              "sessions": 7,
+              "sessions": 2,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            }
+          }
+        },
+        {
+          "date": "2026-11-26",
+          "platforms": {
+            "baidu": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "google": {
+              "sessions": 2,
+              "engaged": 1,
+              "organic_sessions": 2,
+              "referral_sessions": 0
+            },
+            "bing": {
+              "sessions": 5,
+              "engaged": 3,
+              "organic_sessions": 0,
+              "referral_sessions": 5
+            },
+            "other_search": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "ai": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "direct": {
+              "sessions": 41,
+              "engaged": 11,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "other_referral": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "other": {
+              "sessions": 2,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            }
+          }
+        },
+        {
+          "date": "2026-11-27",
+          "platforms": {
+            "baidu": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "google": {
+              "sessions": 5,
+              "engaged": 1,
+              "organic_sessions": 5,
+              "referral_sessions": 0
+            },
+            "bing": {
+              "sessions": 1,
+              "engaged": 1,
+              "organic_sessions": 0,
+              "referral_sessions": 1
+            },
+            "other_search": {
+              "sessions": 2,
+              "engaged": 2,
+              "organic_sessions": 0,
+              "referral_sessions": 2
+            },
+            "ai": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "direct": {
+              "sessions": 40,
+              "engaged": 4,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "other_referral": {
+              "sessions": 1,
+              "engaged": 1,
+              "organic_sessions": 0,
+              "referral_sessions": 1
+            },
+            "other": {
+              "sessions": 2,
+              "engaged": 2,
+              "organic_sessions": 1,
+              "referral_sessions": 0
+            }
+          }
+        },
+        {
+          "date": "2026-11-28",
+          "platforms": {
+            "baidu": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "google": {
+              "sessions": 1,
+              "engaged": 0,
+              "organic_sessions": 1,
+              "referral_sessions": 0
+            },
+            "bing": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "other_search": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "ai": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "direct": {
+              "sessions": 14,
+              "engaged": 3,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "other_referral": {
+              "sessions": 1,
+              "engaged": 1,
+              "organic_sessions": 0,
+              "referral_sessions": 1
+            },
+            "other": {
+              "sessions": 2,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            }
+          }
+        },
+        {
+          "date": "2026-11-29",
+          "platforms": {
+            "baidu": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "google": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "bing": {
+              "sessions": 1,
+              "engaged": 1,
+              "organic_sessions": 0,
+              "referral_sessions": 1
+            },
+            "other_search": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "ai": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "direct": {
+              "sessions": 16,
+              "engaged": 4,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "other_referral": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "other": {
+              "sessions": 1,
               "engaged": 0,
               "organic_sessions": 0,
               "referral_sessions": 0
@@ -4295,24 +4501,24 @@
     },
     "scheduled_collection": true,
     "sync_status": {
-      "status": "failed",
-      "checked_at": "2026-11-30T10:24:07+08:00",
-      "last_successful_capture_at": "2026-11-26T10:02:50.529+08:00",
+      "status": "success",
+      "checked_at": "2026-11-30T10:37:46+08:00",
+      "last_successful_capture_at": "2026-11-30T10:36:19.015+08:00",
       "target_date": "2026-11-29",
-      "failure_kind": "report_unavailable"
+      "data_through": "2026-11-29"
     },
-    "last_successful_capture_at": "2026-11-26T10:02:50.529+08:00",
+    "last_successful_capture_at": "2026-11-30T10:36:19.015+08:00",
     "data_start": "2026-09-15",
-    "data_end": "2026-11-25",
+    "data_end": "2026-11-29",
     "channel_report_complete": true,
     "sources": [
       {
-        "file": "ga4-visits-20261119-20261125-captured-20261126.csv",
-        "sha256": "93afe403569cfe2a5c4a4ee0a0f273d4a590a8bfc2500b718c52c978a576730b"
+        "file": "ga4-visits-20261122-20261129-captured-20261130.csv",
+        "sha256": "1e8a94c5a055fc4cbee6dd7c0310560cbec1b9042da5c4faf9330ff5e051fc08"
       },
       {
-        "file": "ga4-channels-20261119-20261125-captured-20261126.csv",
-        "sha256": "c3367ce8b8ebce229308d9de08f3de1630a9c7cf5b7aaae4ef61daa4e8ae2bf8"
+        "file": "ga4-channels-20261122-20261129-captured-20261130.csv",
+        "sha256": "3f1233dc4ae5079b0a07700aaa33931230ae5a2a87a8fc99f821aa9f101f6a06"
       }
     ],
     "daily": [
@@ -5179,11 +5385,59 @@
           "Referral": 4
         },
         "organic_engaged": 8
+      },
+      {
+        "date": "2026-11-26",
+        "pv": 110,
+        "uv": 49,
+        "new_users": 41,
+        "channels": {
+          "Organic Search": 7,
+          "Direct": 41,
+          "Referral": 0
+        },
+        "organic_engaged": 4
+      },
+      {
+        "date": "2026-11-27",
+        "pv": 85,
+        "uv": 50,
+        "new_users": 48,
+        "channels": {
+          "Organic Search": 9,
+          "Direct": 40,
+          "Referral": 1
+        },
+        "organic_engaged": 5
+      },
+      {
+        "date": "2026-11-28",
+        "pv": 20,
+        "uv": 18,
+        "new_users": 14,
+        "channels": {
+          "Organic Search": 1,
+          "Direct": 14,
+          "Referral": 1
+        },
+        "organic_engaged": 0
+      },
+      {
+        "date": "2026-11-29",
+        "pv": 17,
+        "uv": 18,
+        "new_users": 17,
+        "channels": {
+          "Organic Search": 1,
+          "Direct": 16,
+          "Referral": 0
+        },
+        "organic_engaged": 1
       }
     ]
   },
   "search": {
-    "generated_at": "2026-11-30T10:24:43+08:00",
+    "generated_at": "2026-11-30T10:44:46+08:00",
     "baidu_status": {
       "status": "success",
       "checked_at": "2026-11-30T10:05:06+08:00",
@@ -5467,15 +5721,15 @@
     ],
     "bing_status": {
       "status": "manual_verified",
-      "checked_at": "2026-11-26T10:15:47+08:00",
-      "last_successful_capture_at": "2026-11-26T09:57:42.078+08:00",
-      "data_through": "2026-11-22"
+      "checked_at": "2026-11-30T10:40:21+08:00",
+      "last_successful_capture_at": "2026-11-30T10:39:05.068+08:00",
+      "data_through": "2026-11-27"
     },
     "gsc_status": {
-      "status": "failed",
-      "checked_at": "2026-11-30T10:24:07+08:00",
-      "last_successful_capture_at": "2026-11-26T10:06:44.079+08:00",
-      "failure_kind": "browser_interrupted"
+      "status": "success",
+      "checked_at": "2026-11-30T10:34:20+08:00",
+      "last_successful_capture_at": "2026-11-30T10:33:41.611+08:00",
+      "data_through": "2026-11-27"
     },
     "gsc": {
       "mode": "official_browser_export",
@@ -5568,7 +5822,7 @@
           "impressions": 6,
           "ctr": 0.16666666666666666,
           "position": 7.0,
-          "captured_at": "2026-11-26T10:06:44.079+08:00"
+          "captured_at": "2026-11-30T10:33:41.611+08:00"
         },
         {
           "date": "2026-11-15",
@@ -5576,7 +5830,7 @@
           "impressions": 22,
           "ctr": 0.045454545454545456,
           "position": 3.3,
-          "captured_at": "2026-11-26T10:06:44.079+08:00"
+          "captured_at": "2026-11-30T10:33:41.611+08:00"
         },
         {
           "date": "2026-11-16",
@@ -5584,7 +5838,7 @@
           "impressions": 27,
           "ctr": 0.2222222222222222,
           "position": 4.4,
-          "captured_at": "2026-11-26T10:06:44.079+08:00"
+          "captured_at": "2026-11-30T10:33:41.611+08:00"
         },
         {
           "date": "2026-11-17",
@@ -5592,7 +5846,7 @@
           "impressions": 30,
           "ctr": 0.1,
           "position": 5.1,
-          "captured_at": "2026-11-26T10:06:44.079+08:00"
+          "captured_at": "2026-11-30T10:33:41.611+08:00"
         },
         {
           "date": "2026-11-18",
@@ -5600,7 +5854,7 @@
           "impressions": 43,
           "ctr": 0.023255813953488372,
           "position": 5.6,
-          "captured_at": "2026-11-26T10:06:44.079+08:00"
+          "captured_at": "2026-11-30T10:33:41.611+08:00"
         },
         {
           "date": "2026-11-19",
@@ -5608,7 +5862,7 @@
           "impressions": 43,
           "ctr": 0.023255813953488372,
           "position": 6.5,
-          "captured_at": "2026-11-26T10:06:44.079+08:00"
+          "captured_at": "2026-11-30T10:33:41.611+08:00"
         },
         {
           "date": "2026-11-20",
@@ -5616,7 +5870,7 @@
           "impressions": 32,
           "ctr": 0.03125,
           "position": 5.8,
-          "captured_at": "2026-11-26T10:06:44.079+08:00"
+          "captured_at": "2026-11-30T10:33:41.611+08:00"
         },
         {
           "date": "2026-11-21",
@@ -5624,7 +5878,7 @@
           "impressions": 23,
           "ctr": 0.0,
           "position": 5.4,
-          "captured_at": "2026-11-26T10:06:44.079+08:00"
+          "captured_at": "2026-11-30T10:33:41.611+08:00"
         },
         {
           "date": "2026-11-22",
@@ -5632,7 +5886,7 @@
           "impressions": 56,
           "ctr": 0.05357142857142857,
           "position": 7.5,
-          "captured_at": "2026-11-26T10:06:44.079+08:00"
+          "captured_at": "2026-11-30T10:33:41.611+08:00"
         },
         {
           "date": "2026-11-23",
@@ -5640,7 +5894,39 @@
           "impressions": 162,
           "ctr": 0.018518518518518517,
           "position": 8.0,
-          "captured_at": "2026-11-26T10:06:44.079+08:00"
+          "captured_at": "2026-11-30T10:33:41.611+08:00"
+        },
+        {
+          "date": "2026-11-24",
+          "clicks": 3,
+          "impressions": 133,
+          "ctr": 0.022556390977443608,
+          "position": 8.1,
+          "captured_at": "2026-11-30T10:33:41.611+08:00"
+        },
+        {
+          "date": "2026-11-25",
+          "clicks": 1,
+          "impressions": 146,
+          "ctr": 0.00684931506849315,
+          "position": 6.2,
+          "captured_at": "2026-11-30T10:33:41.611+08:00"
+        },
+        {
+          "date": "2026-11-26",
+          "clicks": 3,
+          "impressions": 222,
+          "ctr": 0.013513513513513514,
+          "position": 12.5,
+          "captured_at": "2026-11-30T10:33:41.611+08:00"
+        },
+        {
+          "date": "2026-11-27",
+          "clicks": 1,
+          "impressions": 239,
+          "ctr": 0.0041841004184100415,
+          "position": 11.4,
+          "captured_at": "2026-11-30T10:33:41.611+08:00"
         }
       ]
     },
