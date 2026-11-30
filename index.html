@@ -25,6 +25,15 @@
 <section id="view-channels" class="view channel" aria-label="渠道分析" hidden>
 <div class="channel-switch segmented" id="channel-mode" aria-label="渠道分析维度"><button class="active" data-mode="platform" aria-pressed="true">来源平台</button><button data-mode="type" aria-pressed="false">渠道类型</button></div>
 <div id="platform-panel"><div class="platform-kpis" id="platform-kpis"></div>
+<section class="panel overview-comparison" id="platform-diagnosis" aria-labelledby="platform-diagnosis-title" hidden>
+  <div class="panel-head"><h2 id="platform-diagnosis-title">百度与必应流量诊断</h2><span class="panel-meta" id="platform-diagnosis-period"></span></div>
+  <div class="table-wrap">
+    <table class="diagnosis-table">
+      <thead><tr><th scope="col">渠道与恢复状态</th><th scope="col">跌在哪里、原因查到哪一步</th><th scope="col">处理与验收</th></tr></thead>
+      <tbody id="platform-diagnosis-table"></tbody>
+    </table>
+  </div>
+</section>
 <div class="panel"><div class="panel-head"><div><h2>各平台到站趋势</h2><p class="platform-subtitle" id="platform-through"></p></div><select id="platform-focus" aria-label="选择来源平台"><option value="search">百度 / 谷歌 / 必应</option><option value="baidu">百度</option><option value="google">谷歌</option><option value="bing">必应</option><option value="other_search">其他搜索</option><option value="ai">AI 助手</option><option value="direct">直接访问</option><option value="other_referral">其他引荐</option><option value="other">其他来源</option></select></div>
 <div class="chart large" id="platform-chart"></div><div class="chart-foot"><div class="legend" id="platform-legend"></div><span>实线：本期　虚线：对比期 · 会话 / 天</span></div>
 <div class="table-wrap"><table><thead><tr><th>来源平台</th><th class="num">对比期会话</th><th class="num">本期会话</th><th class="num" id="platform-net-heading">净增会话</th><th class="num">日均变化</th><th class="num">对比期日均</th><th class="num">本期日均</th><th class="num">互动率</th></tr></thead><tbody id="platform-table"></tbody></table></div>
@@ -149,7 +158,19 @@ function renderLeadSources(){const l=data.leads;if(!l){$('lead-source-panel').hi
 const platformColors={baidu:'#2a5cfa',google:'#169b7b',bing:'#7282c3',other_search:'#7f99ae',ai:'#248eac',direct:'#169b7b',other_referral:'#a98b63',other:'#94a2b8'};
 function platformPeriods(s){const source=data.ga4.source_platforms,byDate=new Map((source?.daily||[]).map(r=>[r.date,r]));return {source,rows:s.rows.map(r=>byDate.get(r.date)||{date:r.date,platforms:null}),base:s.base.map(r=>byDate.get(r.date)||{date:r.date,platforms:null})}}
 function platformValue(row,id,metric='sessions'){return row.platforms?.[id]?.[metric]??null}
+function renderPlatformDiagnosis(){
+ const review=data.analysis_review?.growth_diagnosis;
+ const items=(review?.items||[]).filter(item=>item.platform);
+ $('platform-diagnosis').hidden=!items.length;
+ $('platform-diagnosis-period').textContent=items.length?'固定复盘 · '+items[0].period:'';
+ $('platform-diagnosis-table').innerHTML=items.map(item=>`<tr>
+  <td><strong>${esc(item.topic)}</strong><small>${esc(item.status)}</small></td>
+  <td>${esc(item.fact)}<small>${esc(item.hypothesis)}</small></td>
+  <td>${esc(item.action)}<small>${esc(item.validation)}</small></td>
+ </tr>`).join('');
+}
 function renderPlatforms(s){
+ renderPlatformDiagnosis();
  const {source,rows,base}=platformPeriods(s),sourceMap=new Map((source?.daily||[]).map(r=>[r.date,r])),plotSource=r=>r.pv===null?{platforms:null}:sourceMap.get(r.date)||{platforms:null},platforms=source?.platforms||[{id:'baidu',label:'百度'},{id:'google',label:'谷歌'},{id:'bing',label:'必应'}];
  const total=(period,id,metric='sessions')=>period===rows&&!s.currentComplete?null:sum(period,r=>platformValue(r,id,metric));
  const stats=id=>{const current=total(rows,id),previous=total(base,id),engaged=total(rows,id,'engaged');const currentDaily=current==null?null:current/rows.length,previousDaily=previous==null?null:previous/base.length;return {current,previous,currentDaily,previousDaily,net:current==null||previous==null?null:(s.equalDays?current-previous:currentDaily-previousDaily),change:growth(currentDaily,previousDaily),rate:current?engaged/current:null}};
