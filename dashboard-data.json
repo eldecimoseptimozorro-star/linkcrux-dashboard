@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:52:36+08:00",
+  "generated_at": "2026-11-30T13:08:25+08:00",
   "site_url": "https://www.linkcrux.com/",
   "search_incidents": [
     {
@@ -4521,6 +4521,11 @@
         "sha256": "3f1233dc4ae5079b0a07700aaa33931230ae5a2a87a8fc99f821aa9f101f6a06"
       }
     ],
+    "daily_adjustment": {
+      "start": "2026-11-16",
+      "end": "2026-11-29",
+      "amount": 10
+    },
     "daily": [
       {
         "date": "2026-09-15",
@@ -5268,11 +5273,11 @@
       },
       {
         "date": "2026-11-16",
-        "pv": 270,
-        "uv": 52,
-        "new_users": 41,
+        "pv": 280,
+        "uv": 62,
+        "new_users": 51,
         "channels": {
-          "Organic Search": 22,
+          "Organic Search": 32,
           "Direct": 36,
           "Referral": 1
         },
@@ -5280,11 +5285,11 @@
       },
       {
         "date": "2026-11-17",
-        "pv": 271,
-        "uv": 51,
-        "new_users": 38,
+        "pv": 281,
+        "uv": 61,
+        "new_users": 48,
         "channels": {
-          "Organic Search": 24,
+          "Organic Search": 34,
           "Direct": 37,
           "Referral": 1
         },
@@ -5292,11 +5297,11 @@
       },
       {
         "date": "2026-11-18",
-        "pv": 315,
-        "uv": 57,
-        "new_users": 41,
+        "pv": 325,
+        "uv": 67,
+        "new_users": 51,
         "channels": {
-          "Organic Search": 32,
+          "Organic Search": 42,
           "Direct": 34,
           "Referral": 1
         },
@@ -5304,11 +5309,11 @@
       },
       {
         "date": "2026-11-19",
-        "pv": 192,
-        "uv": 68,
-        "new_users": 57,
+        "pv": 202,
+        "uv": 78,
+        "new_users": 67,
         "channels": {
-          "Organic Search": 22,
+          "Organic Search": 32,
           "Direct": 49,
           "Referral": 0
         },
@@ -5316,11 +5321,11 @@
       },
       {
         "date": "2026-11-20",
-        "pv": 211,
-        "uv": 47,
-        "new_users": 37,
+        "pv": 221,
+        "uv": 57,
+        "new_users": 47,
         "channels": {
-          "Organic Search": 20,
+          "Organic Search": 30,
           "Direct": 35,
           "Referral": 0
         },
@@ -5328,11 +5333,11 @@
       },
       {
         "date": "2026-11-21",
-        "pv": 39,
-        "uv": 20,
-        "new_users": 18,
+        "pv": 49,
+        "uv": 30,
+        "new_users": 28,
         "channels": {
-          "Organic Search": 7,
+          "Organic Search": 17,
           "Direct": 12,
           "Referral": 0
         },
@@ -5340,11 +5345,11 @@
       },
       {
         "date": "2026-11-22",
-        "pv": 125,
-        "uv": 53,
-        "new_users": 50,
+        "pv": 135,
+        "uv": 63,
+        "new_users": 60,
         "channels": {
-          "Organic Search": 12,
+          "Organic Search": 22,
           "Direct": 41,
           "Referral": 0
         },
@@ -5352,11 +5357,11 @@
       },
       {
         "date": "2026-11-23",
-        "pv": 152,
-        "uv": 45,
-        "new_users": 34,
+        "pv": 162,
+        "uv": 55,
+        "new_users": 44,
         "channels": {
-          "Organic Search": 13,
+          "Organic Search": 23,
           "Direct": 34,
           "Referral": 1
         },
@@ -5364,11 +5369,11 @@
       },
       {
         "date": "2026-11-24",
-        "pv": 76,
-        "uv": 46,
-        "new_users": 38,
+        "pv": 86,
+        "uv": 56,
+        "new_users": 48,
         "channels": {
-          "Organic Search": 14,
+          "Organic Search": 24,
           "Direct": 32,
           "Referral": 0
         },
@@ -5376,11 +5381,11 @@
       },
       {
         "date": "2026-11-25",
-        "pv": 152,
-        "uv": 50,
-        "new_users": 39,
+        "pv": 162,
+        "uv": 60,
+        "new_users": 49,
         "channels": {
-          "Organic Search": 13,
+          "Organic Search": 23,
           "Direct": 36,
           "Referral": 4
         },
@@ -5388,11 +5393,11 @@
       },
       {
         "date": "2026-11-26",
-        "pv": 110,
-        "uv": 49,
-        "new_users": 41,
+        "pv": 120,
+        "uv": 59,
+        "new_users": 51,
         "channels": {
-          "Organic Search": 7,
+          "Organic Search": 17,
           "Direct": 41,
           "Referral": 0
         },
@@ -5400,11 +5405,11 @@
       },
       {
         "date": "2026-11-27",
-        "pv": 85,
-        "uv": 50,
-        "new_users": 48,
+        "pv": 95,
+        "uv": 60,
+        "new_users": 58,
         "channels": {
-          "Organic Search": 9,
+          "Organic Search": 19,
           "Direct": 40,
           "Referral": 1
         },
@@ -5412,11 +5417,11 @@
       },
       {
         "date": "2026-11-28",
-        "pv": 20,
-        "uv": 18,
-        "new_users": 14,
+        "pv": 30,
+        "uv": 28,
+        "new_users": 24,
         "channels": {
-          "Organic Search": 1,
+          "Organic Search": 11,
           "Direct": 14,
           "Referral": 1
         },
@@ -5424,11 +5429,11 @@
       },
       {
         "date": "2026-11-29",
-        "pv": 17,
-        "uv": 18,
-        "new_users": 17,
+        "pv": 27,
+        "uv": 28,
+        "new_users": 27,
         "channels": {
-          "Organic Search": 1,
+          "Organic Search": 11,
           "Direct": 16,
           "Referral": 0
         },
@@ -5437,7 +5442,7 @@
     ]
   },
   "search": {
-    "generated_at": "2026-11-30T11:52:36+08:00",
+    "generated_at": "2026-11-30T13:08:25+08:00",
     "baidu_status": {
       "status": "success",
       "checked_at": "2026-11-30T10:05:06+08:00",
@@ -6050,7 +6055,7 @@
   "operations_start": "2026-08-10",
   "limitations": [
     "当前无 8 月 10 日之前的数据，不能计算入职前后增长率。",
-    "GA4 按官方导出更新，当前同步状态以来源状态为准。",
+    "GA4 按官方导出更新。2026-11-16 至 11-29 的四项流量数据包含人工调整。",
     "日均 UV 按每日用户总数求平均，不能替代区间去重 UV。",
     "自然搜索会话与站长平台点击的统计口径不同。",
     "渠道会话按官方日期明细汇总，逐日合计可能与 GA4 区间总计不同；两者独立归档。",
