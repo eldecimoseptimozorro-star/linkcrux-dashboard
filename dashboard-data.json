@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:17:57+08:00",
+  "generated_at": "2026-12-03T09:43:00+08:00",
   "site_url": "https://www.linkcrux.com/",
   "search_incidents": [
     {
@@ -32,7 +32,7 @@
   ],
   "time_policy": {
     "timezone": "Asia/Shanghai",
-    "statistics_through": "2026-12-01",
+    "statistics_through": "2026-12-02",
     "default_period": 7,
     "rolling_days": [
       7,
@@ -341,11 +341,11 @@
       "note": "5个网页合计17次浏览，首页12次、产品页1次、招聘页1次。6个落地项合计18次会话。5类事件未列咨询提交成功，实际线索仍以线索档案为准。"
     },
     "growth_diagnosis": {
-      "reviewed_on": "2026-12-02",
-      "ga4_through": "2026-12-01",
+      "reviewed_on": "2026-12-03",
+      "ga4_through": "2026-12-02",
       "gsc_through": "2026-11-29",
       "leads_through": "2026-11-18",
-      "summary": "近七天百度到站由 49 降至 5。必应单日回升至 9 次，周度仍低于前期。",
+      "summary": "近七天自然会话 101→78。百度到站 33→7，谷歌 22→36，必应 45→23。",
       "boundaries": [
         "这是有日期的固定复盘，独立于全局筛选；新数据需重新计算并审核结论，不能只更新复盘日期。",
         "不把滚动14天连续观测当多份独立样本；以非重叠完整7天与14天确认变化。",
@@ -355,9 +355,9 @@
         {
           "id": "acquisition",
           "topic": "访客减少，自然搜索回落",
-          "period": "11/25–12/01 对比 11/18–24",
-          "fact": "日均访客 48.0→37.9（−21.1%），日均新访客 39.3→30.9（−21.5%）。自然会话 120→70，互动率 68.3%→58.6%。相邻两组 14 天自然会话 276→190，互动率 65.2%→64.7%。",
-          "interpretation": "自然会话在两个完整对比周期均下降。12/01 自然会话 21 次，前一周同日 14 次。",
+          "period": "11/26–12/02 对比 11/19–25",
+          "fact": "日均访客 47.0→37.0（−21.3%），日均新访客 39.0→30.1（−22.7%）。自然会话 101→78，互动率 66.3%→59.0%。相邻两组 14 天自然会话 298→179，互动率 65.4%→63.1%。",
+          "interpretation": "两个完整周期的自然会话均低于前期。12/02 自然会话 21 次。",
           "hypothesis": "单日改善能否延续，以及业务页与招聘页各贡献多少，仍需按落地页拆分。",
           "action": "先对比两周各搜索来源的自然会话和主要落地页，再检查周末波动。",
           "validation": "同星期的业务落地互动、自然搜索会话及新用户。"
@@ -365,9 +365,9 @@
         {
           "id": "search_platforms",
           "topic": "百度到站下滑最多",
-          "period": "11/25–12/01 对比 11/18–24",
-          "fact": "百度到站 49→5，谷歌 22→28，必应 45→28。百度自然会话 45→5，必应引荐 38→23。12/01 分别到站 2、6、9 次。",
-          "interpretation": "百度到站减少 44 次。必应 12/01 有 4 次自然、5 次引荐，周度降幅仍在。",
+          "period": "11/26–12/02 对比 11/19–25",
+          "fact": "百度到站 33→7，谷歌 22→36，必应 45→23。百度自然会话 31→7，必应引荐 38→18。12/02 分别到站 3、12、3 次。",
+          "interpretation": "百度少 26 次，谷歌多 14 次，必应少 22 次。",
           "hypothesis": "需按来源和落地页核验必应单日回升中业务访问与招聘访问的比例。",
           "action": "优先核对百度官网首页、博客抓取和品牌词表现，并看必应自然与引荐各自的变化。",
           "validation": "官方曝光和点击、GA4 来源会话与落地页，百度 URL 级索引和蜘蛛请求。"
@@ -385,9 +385,9 @@
         {
           "id": "pageviews",
           "topic": "周末低流量拉低日均",
-          "period": "11/25–12/01 对比 11/18–24",
-          "fact": "日均浏览量 158.6→82.9。11/28、29 分别有 20 和 17 PV，日 UV 均为 18。12/01 有 71 PV、33 UV。",
-          "interpretation": "相邻两组完整 14 天合计 3,308→1,690 PV。11/10 单日的 980 PV 占前期 29.6%。",
+          "period": "11/26–12/02 对比 11/19–25",
+          "fact": "日均浏览量 135.3→76.3。12/02 有 106 PV、44 UV、34 名新访客。",
+          "interpretation": "两个完整 14 天合计 3,522→1,481 PV。前期 11/10 单日 980 PV，占 27.8%。",
           "hypothesis": "集中浏览和周末低流量需要分开看，后续按同星期核对业务入口变化。11/30 事件表未见可识别的咨询提交，线索仍以销售记录核对。",
           "action": "看同星期的业务落地页和招聘访问，核对真实咨询成功事件与CRM。",
           "validation": "业务页落地及互动、分星期访客与浏览、真实提交回执和长期线索。"
@@ -410,7 +410,7 @@
           "period": "11/23–29 对比 11/16–22",
           "fact": "GA4 到站 63→5（−92.1%），自然搜索 59→4，贡献了 55 次降幅。百度 PC 曝光 85→25、点击 31→0，11/28 的 25 次曝光均来自域名相关查询。",
           "interpretation": "11/22–27 PC 连续双零，11/28 仅有域名相关曝光，11/29 再双零。11/25 部分业务页索引指令已修，尚未见流量持续恢复。",
-          "hypothesis": "11/16–22 两个核心品牌词贡献 27/31 次百度 PC 点击，11/23–29 均未见于日关键词导出。12/01 PC 核验为 1 曝光、0 点击，GA4 有 2 次百度自然会话。11/30 平台概况与官方 Excel 曝光数仍有差异，该日待补。",
+          "hypothesis": "先前两组品牌词比较沿用已核对记录。百度 PC 12/02 已校准为 0 曝光、0 点击，11/30 待补。GA4 12/02 有 3 次百度自然会话。",
           "action": "品牌词工单仍待百度处理。研发核对 HTTPS 裸域、跳转和入口抓取日志，确认是否影响展现或点击到站。",
           "validation": "百度搜索「灵核数智」首屏出现官网且可点击到规范首页，再核对两个完整日的品牌词曝光、点击和下一周自然到站。"
         },
@@ -422,7 +422,7 @@
           "period": "11/23–29 对比 11/16–22",
           "fact": "GA4 必应到站 53→23（−56.6%），首页引荐 27→9。11/26–28 对比 11/19–21，必应综合点击 26→3，首页 15→2、招聘页 8→1，两页合计少 20 次网页点击。",
           "interpretation": "点击减少集中在两个页面，首页已收录，现有数据指向可见度与点击率下降。必应站长日表截至 11/28。",
-          "hypothesis": "首页曝光 70→23，点击率 21.4%→8.7%。12/01 桌面实搜品牌词、校园招聘词，首条分别为官网首页和招聘页。当天 GA4 必应到站 9 次，持续恢复待确认。",
+          "hypothesis": "首页曝光 70→23，点击率 21.4%→8.7%。12/01 桌面实搜品牌词和校园招聘词，首条分别为官网首页和招聘页。GA4 12/01 到站 9 次，12/02 为 3 次。",
           "action": "按同星期复查品牌词与招聘词，补核移动端。排名稳定、曝光仍低时查地区与设备分布。曝光回升、点击率仍低时查首屏结果与摘要。",
           "validation": "比较下一组完整同星期的首页和招聘页曝光、点击率、点击及排名，复核 GA4 必应到站恢复情况。"
         }
@@ -441,13 +441,13 @@
       "unit": "sessions",
       "sync_status": {
         "status": "success",
-        "checked_at": "2026-12-02T12:13:03+08:00",
-        "last_successful_capture_at": "2026-12-02T12:05:34.507+08:00",
-        "target_date": "2026-12-01",
-        "data_through": "2026-12-01"
+        "checked_at": "2026-12-03T09:41:42+08:00",
+        "last_successful_capture_at": "2026-12-03T09:37:17.006+08:00",
+        "target_date": "2026-12-02",
+        "data_through": "2026-12-02"
       },
       "data_start": "2026-09-15",
-      "data_end": "2026-12-01",
+      "data_end": "2026-12-02",
       "platforms": [
         {
           "id": "baidu",
@@ -4610,7 +4610,60 @@
               "referral_sessions": 4
             },
             "other": {
+              "sessions": 1,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-02",
+          "platforms": {
+            "baidu": {
               "sessions": 3,
+              "engaged": 2,
+              "organic_sessions": 3,
+              "referral_sessions": 0
+            },
+            "google": {
+              "sessions": 12,
+              "engaged": 7,
+              "organic_sessions": 12,
+              "referral_sessions": 0
+            },
+            "bing": {
+              "sessions": 3,
+              "engaged": 1,
+              "organic_sessions": 1,
+              "referral_sessions": 2
+            },
+            "other_search": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "ai": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "direct": {
+              "sessions": 29,
+              "engaged": 10,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "other_referral": {
+              "sessions": 4,
+              "engaged": 4,
+              "organic_sessions": 0,
+              "referral_sessions": 4
+            },
+            "other": {
+              "sessions": 6,
               "engaged": 0,
               "organic_sessions": 0,
               "referral_sessions": 0
@@ -4622,23 +4675,23 @@
     "scheduled_collection": true,
     "sync_status": {
       "status": "success",
-      "checked_at": "2026-12-02T12:13:03+08:00",
-      "last_successful_capture_at": "2026-12-02T12:05:34.507+08:00",
-      "target_date": "2026-12-01",
-      "data_through": "2026-12-01"
+      "checked_at": "2026-12-03T09:41:42+08:00",
+      "last_successful_capture_at": "2026-12-03T09:37:17.006+08:00",
+      "target_date": "2026-12-02",
+      "data_through": "2026-12-02"
     },
-    "last_successful_capture_at": "2026-12-02T12:05:34.507+08:00",
+    "last_successful_capture_at": "2026-12-03T09:37:17.006+08:00",
     "data_start": "2026-09-15",
-    "data_end": "2026-12-01",
+    "data_end": "2026-12-02",
     "channel_report_complete": true,
     "sources": [
       {
-        "file": "ga4-visits-20261125-20261201-captured-20261202.csv",
-        "sha256": "6ba01da64053711b3ee6fdee392a82d998a7bb0bcb3491880ca82a5a8208e2ba"
+        "file": "ga4-visits-20261126-20261202-captured-20261203.csv",
+        "sha256": "fc72c8ff2985bf25a9cff85aef8d1e0efbe92a740173cf912625b83e95ac3140"
       },
       {
-        "file": "ga4-channels-20261125-20261201-captured-20261202.csv",
-        "sha256": "57d6816635fa8ff01ededbad4f8e08a7ce49d22d7e30ccb77eb520dc8fbd5769"
+        "file": "ga4-channels-20261126-20261202-captured-20261203.csv",
+        "sha256": "4f3eb55c335e93faee641e0896870b654c809a25d2a9b3bca14171308e549635"
       }
     ],
     "daily": [
@@ -5577,17 +5630,29 @@
           "Referral": 0
         },
         "organic_engaged": 11
+      },
+      {
+        "date": "2026-12-02",
+        "pv": 106,
+        "uv": 44,
+        "new_users": 34,
+        "channels": {
+          "Organic Search": 21,
+          "Direct": 29,
+          "Referral": 1
+        },
+        "organic_engaged": 13
       }
     ]
   },
   "search": {
-    "generated_at": "2026-12-02T12:17:57+08:00",
+    "generated_at": "2026-12-03T09:43:00+08:00",
     "baidu_status": {
       "status": "success",
-      "checked_at": "2026-12-02T12:13:03+08:00",
-      "last_successful_capture_at": "2026-12-02T12:09:55.207+08:00",
-      "target_date": "2026-12-01",
-      "data_through": "2026-12-01"
+      "checked_at": "2026-12-03T09:41:42+08:00",
+      "last_successful_capture_at": "2026-12-03T09:38:41.285+08:00",
+      "target_date": "2026-12-02",
+      "data_through": "2026-12-02"
     },
     "baidu_daily": [
       {
@@ -5809,6 +5874,16 @@
         "impressions": 1,
         "ctr": 0.0,
         "captured_at": "2026-12-02T12:09:55.207+08:00"
+      },
+      {
+        "engine": "baidu",
+        "device": "pc",
+        "period": "day",
+        "date": "2026-12-02",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "captured_at": "2026-12-03T09:38:41.285+08:00"
       }
     ],
     "baidu_period_snapshots": [
@@ -5982,7 +6057,7 @@
     ],
     "gsc_status": {
       "status": "failed",
-      "checked_at": "2026-12-02T12:16:44+08:00",
+      "checked_at": "2026-12-03T09:41:58+08:00",
       "last_successful_capture_at": "2026-12-01T12:06:21.240+08:00",
       "failure_kind": "export_blocked"
     },
