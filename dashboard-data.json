@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:43:00+08:00",
+  "generated_at": "2026-12-03T12:02:48+08:00",
   "site_url": "https://www.linkcrux.com/",
   "search_incidents": [
     {
@@ -5646,7 +5646,7 @@
     ]
   },
   "search": {
-    "generated_at": "2026-12-03T09:43:00+08:00",
+    "generated_at": "2026-12-03T12:02:48+08:00",
     "baidu_status": {
       "status": "success",
       "checked_at": "2026-12-03T09:41:42+08:00",
@@ -6057,7 +6057,7 @@
     ],
     "gsc_status": {
       "status": "failed",
-      "checked_at": "2026-12-03T09:41:58+08:00",
+      "checked_at": "2026-12-03T12:02:25+08:00",
       "last_successful_capture_at": "2026-12-01T12:06:21.240+08:00",
       "failure_kind": "export_blocked"
     },
