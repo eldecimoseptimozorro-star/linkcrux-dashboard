@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:08:11+08:00",
+  "generated_at": "2026-12-04T10:08:32+08:00",
   "site_url": "https://www.linkcrux.com/",
   "search_incidents": [
     {
@@ -28,6 +28,20 @@
       "fact": "GSC 全站曝光 254→1,650，点击 15→12。按页面汇总，98 个博客详情页曝光 156→1,456，点击 0→1。首页曝光 52→115，点击 13→10。按设备汇总，桌面点击 15→11。",
       "action": "先核对首页品牌词点击率。再从高曝光文章中选与业务意图最匹配的页面，检查标题、摘要和到产品页的内链。",
       "next_verification": "同一页面和设备的搜索点击率、点击及平均位置，再核对 GA4 文章到站互动和真实咨询回执。"
+    },
+    {
+      "id": "baidu_pc_zero_2026-12-02",
+      "source": "baidu_pc",
+      "priority": "P1",
+      "status": "open",
+      "started_on": "2026-12-02",
+      "data_through": "2026-12-03",
+      "consecutive_days": 2,
+      "title": "百度PC搜索连续归零，原因未定位",
+      "period": "2026-12-02—2026-12-03",
+      "fact": "连续2个已核对完整日曝光、点击均为0；PC口径，不代表全站或移动搜索归零。",
+      "action": "按异常处理：核对品牌词、官方索引与抓取异常，并查真实蜘蛛日志；未查明前保留未定位状态。",
+      "next_verification": "平台数据回拉、官方索引/抓取记录与服务器访问日志；仅HTTP200不能结案。"
     }
   ],
   "time_policy": {
@@ -5646,11 +5660,11 @@
     ]
   },
   "search": {
-    "generated_at": "2026-12-04T10:08:11+08:00",
+    "generated_at": "2026-12-04T10:08:32+08:00",
     "baidu_status": {
       "status": "success",
-      "checked_at": "2026-12-04T10:08:11+08:00",
-      "last_successful_capture_at": "2026-12-04T10:04:57.615+08:00"
+      "checked_at": "2026-12-04T10:08:32+08:00",
+      "last_successful_capture_at": "2026-12-04T10:04:28.266+08:00"
     },
     "baidu_daily": [
       {
@@ -5892,6 +5906,16 @@
         "impressions": 0,
         "ctr": null,
         "captured_at": "2026-12-03T09:38:41.285+08:00"
+      },
+      {
+        "engine": "baidu",
+        "device": "pc",
+        "period": "day",
+        "date": "2026-12-03",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "captured_at": "2026-12-04T10:04:28.266+08:00"
       }
     ],
     "baidu_period_snapshots": [
