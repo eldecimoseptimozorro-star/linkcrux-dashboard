@@ -1,6 +1,204 @@
 {
-  "generated_at": "2026-12-07T20:17:13+08:00",
+  "generated_at": "2026-12-07T21:25:35+08:00",
   "site_url": "https://www.linkcrux.com/",
+  "traffic_alerts": [
+    {
+      "id": "google-2-2026-12-05",
+      "metric": "google",
+      "label": "谷歌到站",
+      "unit": "次",
+      "days": 2,
+      "current": {
+        "start": "2026-12-05",
+        "end": "2026-12-06",
+        "total": 0
+      },
+      "previous": {
+        "start": "2026-12-03",
+        "end": "2026-12-04",
+        "total": 21
+      },
+      "same_weekdays": {
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "total": 1
+      },
+      "drop_pct": 100.0,
+      "severe": true,
+      "basis_days": 1,
+      "next_step": "核对 GA4 谷歌来源、落地页及 GSC 对应日期的点击。"
+    },
+    {
+      "id": "baidu-2-2026-12-06",
+      "metric": "baidu",
+      "label": "百度到站",
+      "unit": "次",
+      "days": 2,
+      "current": {
+        "start": "2026-12-05",
+        "end": "2026-12-06",
+        "total": 1
+      },
+      "previous": {
+        "start": "2026-12-03",
+        "end": "2026-12-04",
+        "total": 7
+      },
+      "same_weekdays": {
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "total": 0
+      },
+      "drop_pct": 85.7,
+      "severe": true,
+      "basis_days": 1,
+      "next_step": "核对 GA4 百度自然搜索及引荐，并复查品牌词和百度站长日报。"
+    },
+    {
+      "id": "organic-2-2026-12-06",
+      "metric": "organic",
+      "label": "自然搜索会话",
+      "unit": "次",
+      "days": 2,
+      "current": {
+        "start": "2026-12-05",
+        "end": "2026-12-06",
+        "total": 16
+      },
+      "previous": {
+        "start": "2026-12-03",
+        "end": "2026-12-04",
+        "total": 52
+      },
+      "same_weekdays": {
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "total": 2
+      },
+      "drop_pct": 69.2,
+      "severe": false,
+      "basis_days": 1,
+      "next_step": "对照主要搜索来源与落地页，核对网站入口和采集状态。"
+    },
+    {
+      "id": "pv-2-2026-12-05",
+      "metric": "pv",
+      "label": "全站浏览量",
+      "unit": "次",
+      "days": 2,
+      "current": {
+        "start": "2026-12-05",
+        "end": "2026-12-06",
+        "total": 123
+      },
+      "previous": {
+        "start": "2026-12-03",
+        "end": "2026-12-04",
+        "total": 293
+      },
+      "same_weekdays": {
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "total": 37
+      },
+      "drop_pct": 58.0,
+      "severe": false,
+      "basis_days": 1,
+      "next_step": "拆分主要渠道和页面，核对活动记录及流量入口。"
+    },
+    {
+      "id": "uv-2-2026-12-06",
+      "metric": "uv",
+      "label": "日均访客",
+      "unit": "人",
+      "days": 2,
+      "current": {
+        "start": "2026-12-05",
+        "end": "2026-12-06",
+        "total": 58
+      },
+      "previous": {
+        "start": "2026-12-03",
+        "end": "2026-12-04",
+        "total": 114
+      },
+      "same_weekdays": {
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "total": 36
+      },
+      "drop_pct": 49.1,
+      "severe": false,
+      "basis_days": 2,
+      "next_step": "拆分主要渠道、新访客和页面，核对活动记录。"
+    },
+    {
+      "id": "baidu-14-2026-12-01",
+      "metric": "baidu",
+      "label": "百度到站",
+      "unit": "次",
+      "days": 14,
+      "current": {
+        "start": "2026-11-23",
+        "end": "2026-12-06",
+        "total": 20
+      },
+      "previous": {
+        "start": "2026-11-09",
+        "end": "2026-11-22",
+        "total": 113
+      },
+      "same_weekdays": null,
+      "drop_pct": 82.3,
+      "severe": true,
+      "basis_days": 1,
+      "next_step": "核对 GA4 百度自然搜索及引荐，并复查品牌词和百度站长日报。"
+    },
+    {
+      "id": "pv-14-2026-11-26",
+      "metric": "pv",
+      "label": "全站浏览量",
+      "unit": "次",
+      "days": 14,
+      "current": {
+        "start": "2026-11-23",
+        "end": "2026-12-06",
+        "total": 1330
+      },
+      "previous": {
+        "start": "2026-11-09",
+        "end": "2026-11-22",
+        "total": 3703
+      },
+      "same_weekdays": null,
+      "drop_pct": 64.1,
+      "severe": false,
+      "basis_days": 1,
+      "next_step": "拆分主要渠道和页面，核对活动记录及流量入口。"
+    },
+    {
+      "id": "organic-14-2026-12-01",
+      "metric": "organic",
+      "label": "自然搜索会话",
+      "unit": "次",
+      "days": 14,
+      "current": {
+        "start": "2026-11-23",
+        "end": "2026-12-06",
+        "total": 186
+      },
+      "previous": {
+        "start": "2026-11-09",
+        "end": "2026-11-22",
+        "total": 289
+      },
+      "same_weekdays": null,
+      "drop_pct": 35.6,
+      "severe": false,
+      "basis_days": 1,
+      "next_step": "对照主要搜索来源与落地页，核对网站入口和采集状态。"
+    }
+  ],
   "search_incidents": [
     {
       "id": "baidu_pc_zero_2026-11-22",
@@ -5900,7 +6098,7 @@
     ]
   },
   "search": {
-    "generated_at": "2026-12-07T20:17:13+08:00",
+    "generated_at": "2026-12-07T21:25:35+08:00",
     "baidu_status": {
       "status": "success",
       "checked_at": "2026-12-07T10:05:06+08:00",
