@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:02:49+08:00",
+  "generated_at": "2026-12-07T10:05:06+08:00",
   "site_url": "https://www.linkcrux.com/",
   "search_incidents": [
     {
@@ -5900,11 +5900,11 @@
     ]
   },
   "search": {
-    "generated_at": "2026-12-07T10:02:49+08:00",
+    "generated_at": "2026-12-07T10:05:06+08:00",
     "baidu_status": {
       "status": "success",
-      "checked_at": "2026-12-07T10:02:49+08:00",
-      "last_successful_capture_at": "2026-12-07T10:01:36+08:00"
+      "checked_at": "2026-12-07T10:05:06+08:00",
+      "last_successful_capture_at": "2026-12-07T10:04:24+08:00"
     },
     "baidu_daily": [
       {
@@ -6248,6 +6248,18 @@
         "impressions": 226,
         "ctr": 0.336283185840708,
         "captured_at": "2026-11-30T10:02:02.373534+08:00"
+      },
+      {
+        "engine": "baidu",
+        "device": "pc",
+        "period": "rolling_30_days",
+        "date_start": "2026-11-07",
+        "date_end": "2026-12-06",
+        "as_of_date": "2026-12-07",
+        "clicks": 58,
+        "impressions": 175,
+        "ctr": 0.3314285714285714,
+        "captured_at": "2026-12-07T10:04:24+08:00"
       }
     ],
     "bing_status": {
@@ -6358,10 +6370,10 @@
       }
     ],
     "gsc_status": {
-      "status": "success",
-      "checked_at": "2026-12-04T10:57:29+08:00",
+      "status": "failed",
+      "checked_at": "2026-12-07T10:05:06+08:00",
       "last_successful_capture_at": "2026-12-04T10:51:35.202+08:00",
-      "data_through": "2026-12-01"
+      "failure_kind": "browser_export_failed"
     },
     "gsc": {
       "mode": "official_browser_export",
