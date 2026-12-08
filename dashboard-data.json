@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:25:35+08:00",
+  "generated_at": "2026-12-08T10:05:32+08:00",
   "site_url": "https://www.linkcrux.com/",
   "traffic_alerts": [
     {
@@ -9,128 +9,24 @@
       "unit": "次",
       "days": 2,
       "current": {
-        "start": "2026-12-05",
-        "end": "2026-12-06",
-        "total": 0
+        "start": "2026-12-06",
+        "end": "2026-12-07",
+        "total": 6
       },
       "previous": {
-        "start": "2026-12-03",
-        "end": "2026-12-04",
-        "total": 21
+        "start": "2026-12-04",
+        "end": "2026-12-05",
+        "total": 12
       },
       "same_weekdays": {
-        "start": "2026-11-28",
-        "end": "2026-11-29",
-        "total": 1
+        "start": "2026-11-29",
+        "end": "2026-11-30",
+        "total": 10
       },
-      "drop_pct": 100.0,
-      "severe": true,
+      "drop_pct": 50.0,
+      "severe": false,
       "basis_days": 1,
       "next_step": "核对 GA4 谷歌来源、落地页及 GSC 对应日期的点击。"
-    },
-    {
-      "id": "baidu-2-2026-12-06",
-      "metric": "baidu",
-      "label": "百度到站",
-      "unit": "次",
-      "days": 2,
-      "current": {
-        "start": "2026-12-05",
-        "end": "2026-12-06",
-        "total": 1
-      },
-      "previous": {
-        "start": "2026-12-03",
-        "end": "2026-12-04",
-        "total": 7
-      },
-      "same_weekdays": {
-        "start": "2026-11-28",
-        "end": "2026-11-29",
-        "total": 0
-      },
-      "drop_pct": 85.7,
-      "severe": true,
-      "basis_days": 1,
-      "next_step": "核对 GA4 百度自然搜索及引荐，并复查品牌词和百度站长日报。"
-    },
-    {
-      "id": "organic-2-2026-12-06",
-      "metric": "organic",
-      "label": "自然搜索会话",
-      "unit": "次",
-      "days": 2,
-      "current": {
-        "start": "2026-12-05",
-        "end": "2026-12-06",
-        "total": 16
-      },
-      "previous": {
-        "start": "2026-12-03",
-        "end": "2026-12-04",
-        "total": 52
-      },
-      "same_weekdays": {
-        "start": "2026-11-28",
-        "end": "2026-11-29",
-        "total": 2
-      },
-      "drop_pct": 69.2,
-      "severe": false,
-      "basis_days": 1,
-      "next_step": "对照主要搜索来源与落地页，核对网站入口和采集状态。"
-    },
-    {
-      "id": "pv-2-2026-12-05",
-      "metric": "pv",
-      "label": "全站浏览量",
-      "unit": "次",
-      "days": 2,
-      "current": {
-        "start": "2026-12-05",
-        "end": "2026-12-06",
-        "total": 123
-      },
-      "previous": {
-        "start": "2026-12-03",
-        "end": "2026-12-04",
-        "total": 293
-      },
-      "same_weekdays": {
-        "start": "2026-11-28",
-        "end": "2026-11-29",
-        "total": 37
-      },
-      "drop_pct": 58.0,
-      "severe": false,
-      "basis_days": 1,
-      "next_step": "拆分主要渠道和页面，核对活动记录及流量入口。"
-    },
-    {
-      "id": "uv-2-2026-12-06",
-      "metric": "uv",
-      "label": "日均访客",
-      "unit": "人",
-      "days": 2,
-      "current": {
-        "start": "2026-12-05",
-        "end": "2026-12-06",
-        "total": 58
-      },
-      "previous": {
-        "start": "2026-12-03",
-        "end": "2026-12-04",
-        "total": 114
-      },
-      "same_weekdays": {
-        "start": "2026-11-28",
-        "end": "2026-11-29",
-        "total": 36
-      },
-      "drop_pct": 49.1,
-      "severe": false,
-      "basis_days": 2,
-      "next_step": "拆分主要渠道、新访客和页面，核对活动记录。"
     },
     {
       "id": "baidu-14-2026-12-01",
@@ -139,17 +35,17 @@
       "unit": "次",
       "days": 14,
       "current": {
-        "start": "2026-11-23",
-        "end": "2026-12-06",
-        "total": 20
+        "start": "2026-11-24",
+        "end": "2026-12-07",
+        "total": 23
       },
       "previous": {
-        "start": "2026-11-09",
-        "end": "2026-11-22",
-        "total": 113
+        "start": "2026-11-10",
+        "end": "2026-11-23",
+        "total": 106
       },
       "same_weekdays": null,
-      "drop_pct": 82.3,
+      "drop_pct": 78.3,
       "severe": true,
       "basis_days": 1,
       "next_step": "核对 GA4 百度自然搜索及引荐，并复查品牌词和百度站长日报。"
@@ -161,42 +57,20 @@
       "unit": "次",
       "days": 14,
       "current": {
-        "start": "2026-11-23",
-        "end": "2026-12-06",
+        "start": "2026-11-24",
+        "end": "2026-12-07",
         "total": 1330
       },
       "previous": {
-        "start": "2026-11-09",
-        "end": "2026-11-22",
-        "total": 3703
+        "start": "2026-11-10",
+        "end": "2026-11-23",
+        "total": 3542
       },
       "same_weekdays": null,
-      "drop_pct": 64.1,
+      "drop_pct": 62.5,
       "severe": false,
       "basis_days": 1,
       "next_step": "拆分主要渠道和页面，核对活动记录及流量入口。"
-    },
-    {
-      "id": "organic-14-2026-12-01",
-      "metric": "organic",
-      "label": "自然搜索会话",
-      "unit": "次",
-      "days": 14,
-      "current": {
-        "start": "2026-11-23",
-        "end": "2026-12-06",
-        "total": 186
-      },
-      "previous": {
-        "start": "2026-11-09",
-        "end": "2026-11-22",
-        "total": 289
-      },
-      "same_weekdays": null,
-      "drop_pct": 35.6,
-      "severe": false,
-      "basis_days": 1,
-      "next_step": "对照主要搜索来源与落地页，核对网站入口和采集状态。"
     }
   ],
   "search_incidents": [
@@ -236,15 +110,15 @@
       "data_through": "2026-12-06",
       "consecutive_days": 5,
       "title": "百度到站周度回升，PC 搜索日报仍为零",
-      "period": "11/30–12/06 对比 11/23–29",
-      "fact": "GA4 百度到站从 5 次增至 15 次，本期均为自然搜索。12 月 4–6 日分别有 3、1、0 次。百度 PC 12 月 2–6 日连续五天记录 0 曝光、0 点击。",
-      "action": "12 月 7 日复读既有百度品牌词工单，状态为未处理。裸域 HTTPS 按原 301 跳转方案验收。",
+      "period": "12/01–07 对比 11/24–30",
+      "fact": "GA4 百度到站 6→17，本期均为自然搜索，12 月 7 日 4 次。百度 PC 12 月 7 日概况为 0 曝光，官方关键词表为 1 曝光，点击均为 0。",
+      "action": "已归档官方关键词表。待百度概况与明细一致后补入 12 月 7 日，并继续跟进品牌词工单。",
       "next_verification": "用首页和文章验证跳转保留路径及参数。百度首页恢复展示官网后，复核两个完整日的品牌词曝光、点击和 GA4 到站。"
     }
   ],
   "time_policy": {
     "timezone": "Asia/Shanghai",
-    "statistics_through": "2026-12-06",
+    "statistics_through": "2026-12-07",
     "default_period": 7,
     "rolling_days": [
       7,
@@ -553,11 +427,11 @@
       "note": "5个网页合计17次浏览，首页12次、产品页1次、招聘页1次。6个落地项合计18次会话。5类事件未列咨询提交成功，实际线索仍以线索档案为准。"
     },
     "growth_diagnosis": {
-      "reviewed_on": "2026-12-07",
-      "ga4_through": "2026-12-06",
+      "reviewed_on": "2026-12-08",
+      "ga4_through": "2026-12-07",
       "gsc_through": "2026-12-04",
       "leads_through": "2026-11-18",
-      "summary": "最近七天自然搜索会话由 58 增至 128，浏览量由 612 增至 718。相邻两个 14 天的自然搜索会话仍由 289 降至 186。百度 PC 日报 12 月 2–6 日连续双零。",
+      "summary": "12 月 7 日自然搜索从前一天 8 次回到 28 次。最近七天自然搜索 63→138，最近两天谷歌到站仍由 12 次降至 6 次。",
       "boundaries": [
         "这是有日期的固定复盘，独立于全局筛选；新数据需重新计算并审核结论，不能只更新复盘日期。",
         "不把滚动14天连续观测当多份独立样本；以非重叠完整7天与14天确认变化。",
@@ -567,13 +441,13 @@
         {
           "id": "baidu_crawl",
           "platform": "baidu",
-          "status": "GA4 到站回升 · 百度工单未处理",
+          "status": "GA4 到站回升 · 百度日报待校准",
           "topic": "百度到站周度回升，PC 搜索日报仍为零",
-          "period": "11/30–12/06 对比 11/23–29",
-          "fact": "GA4 百度到站从 5 次增至 15 次，本期均为自然搜索。12 月 4–6 日分别有 3、1、0 次。百度 PC 12 月 2–6 日连续五天记录 0 曝光、0 点击。",
+          "period": "12/01–07 对比 11/24–30",
+          "fact": "GA4 百度到站 6→17，本期均为自然搜索，12 月 7 日 4 次。百度 PC 12 月 7 日概况为 0 曝光，官方关键词表为 1 曝光，点击均为 0。",
           "interpretation": "12 月 7 日复测，裸域 HTTPS 首页及文章仍连接超时，www HTTPS 正常。",
           "hypothesis": "品牌词在自然搜索结果中的当前位置待复查，仍需实际蜘蛛日志核对异常成因。",
-          "action": "12 月 7 日复读既有百度品牌词工单，状态为未处理。裸域 HTTPS 按原 301 跳转方案验收。",
+          "action": "已归档官方关键词表。待百度概况与明细一致后补入 12 月 7 日，并继续跟进品牌词工单。",
           "validation": "用首页和文章验证跳转保留路径及参数。百度首页恢复展示官网后，复核两个完整日的品牌词曝光、点击和 GA4 到站。"
         },
         {
@@ -588,11 +462,11 @@
         },
         {
           "id": "acquisition",
-          "topic": "自然搜索与浏览量周度回升",
-          "period": "11/30–12/06 对比 11/23–29",
-          "fact": "浏览量 612→718（+17.3%），日均访客 39.4→42.3。自然搜索会话 58→128，互动率 60.3%→68.8%。相邻两个 14 天的自然搜索会话 289→186。",
-          "interpretation": "谷歌、必应和百度的 GA4 到站分别增加 23、26、10 次。必应的增长主要来自引荐。",
-          "hypothesis": "自然搜索回升后，业务落地页的访问和互动是否同步回升仍需核对。",
+          "topic": "自然搜索单日回升，谷歌两日到站仍低",
+          "period": "12/01–07 对比 11/24–30",
+          "fact": "近七天浏览量 585→745，自然搜索会话 63→138。12 月 7 日自然搜索 28 次，较前一日增加 20 次。",
+          "interpretation": "最近两天自然搜索 34→36，谷歌到站 12→6。谷歌 12 月 7 日恢复到站，持续性待复核。",
+          "hypothesis": "谷歌落地页及 Google 搜索对应日期的点击变化待核验。",
           "action": "比较两周主要搜索落地页，核对产品、案例及招聘页各自的互动变化。",
           "validation": "同星期自然搜索会话、业务落地页互动和新访客。"
         },
@@ -601,9 +475,9 @@
           "platform": "bing",
           "status": "到站周度回升 · 站长数据待补",
           "topic": "必应到站回升，主要来自引荐",
-          "period": "GA4 11/30–12/06 对比 11/23–29 · 站长数据截至 11/28",
-          "fact": "GA4 必应到站 23→49，互动 15→34。引荐 20→42，自然搜索 3→7。",
-          "interpretation": "增加的 26 次到站中，22 次来自引荐。",
+          "period": "GA4 12/01–07 对比 11/24–30 · 站长数据截至 11/28",
+          "fact": "GA4 必应到站 21→63，其中引荐 20→56，自然搜索 1→7。12 月 7 日的 18 次到站均为引荐。",
+          "interpretation": "净增加的 42 次到站中，36 次来自引荐。",
           "hypothesis": "站长日表截至 11/28，首页和招聘页的搜索点击近况仍待官网资源的官方报表核验。",
           "action": "补齐站长日表后按同星期复查首页和招聘页，并对照移动端和桌面端。",
           "validation": "首页和招聘页同星期曝光、点击率、点击及排名，GA4 必应到站连续变化。"
@@ -633,13 +507,13 @@
       "unit": "sessions",
       "sync_status": {
         "status": "success",
-        "checked_at": "2026-12-07T10:02:48+08:00",
-        "last_successful_capture_at": "2026-12-07T09:58:52+08:00",
-        "target_date": "2026-12-06",
-        "data_through": "2026-12-06"
+        "checked_at": "2026-12-08T10:04:03+08:00",
+        "last_successful_capture_at": "2026-12-08T10:02:18+08:00",
+        "target_date": "2026-12-07",
+        "data_through": "2026-12-07"
       },
       "data_start": "2026-09-15",
-      "data_end": "2026-12-06",
+      "data_end": "2026-12-07",
       "platforms": [
         {
           "id": "baidu",
@@ -5067,6 +4941,59 @@
               "referral_sessions": 0
             },
             "other": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-07",
+          "platforms": {
+            "baidu": {
+              "sessions": 4,
+              "engaged": 4,
+              "organic_sessions": 4,
+              "referral_sessions": 0
+            },
+            "google": {
+              "sessions": 6,
+              "engaged": 1,
+              "organic_sessions": 6,
+              "referral_sessions": 0
+            },
+            "bing": {
+              "sessions": 18,
+              "engaged": 12,
+              "organic_sessions": 0,
+              "referral_sessions": 18
+            },
+            "other_search": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "ai": {
+              "sessions": 1,
+              "engaged": 1,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "direct": {
+              "sessions": 41,
+              "engaged": 10,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "other_referral": {
+              "sessions": 1,
+              "engaged": 1,
+              "organic_sessions": 0,
+              "referral_sessions": 1
+            },
+            "other": {
               "sessions": 2,
               "engaged": 0,
               "organic_sessions": 0,
@@ -5079,23 +5006,23 @@
     "scheduled_collection": true,
     "sync_status": {
       "status": "success",
-      "checked_at": "2026-12-07T10:02:48+08:00",
-      "last_successful_capture_at": "2026-12-07T09:58:52+08:00",
-      "target_date": "2026-12-06",
-      "data_through": "2026-12-06"
+      "checked_at": "2026-12-08T10:04:03+08:00",
+      "last_successful_capture_at": "2026-12-08T10:02:18+08:00",
+      "target_date": "2026-12-07",
+      "data_through": "2026-12-07"
     },
-    "last_successful_capture_at": "2026-12-07T09:58:52+08:00",
+    "last_successful_capture_at": "2026-12-08T10:02:18+08:00",
     "data_start": "2026-09-15",
-    "data_end": "2026-12-06",
+    "data_end": "2026-12-07",
     "channel_report_complete": true,
     "sources": [
       {
-        "file": "ga4-visits-20261130-20261206-captured-20261207.csv",
-        "sha256": "0b7f108c454e7b57ea456cfc90a8e07e436d6398f9b4e54db3df9d7e028d2653"
+        "file": "ga4-visits-20261201-20261207-captured-20261208.csv",
+        "sha256": "f6ab4181afe3cae94cf56293763e164865cd41f106112e2df3362d8d812501c5"
       },
       {
-        "file": "ga4-channels-20261130-20261206-captured-20261207.csv",
-        "sha256": "149ac9450883cca47d19604698de773a262d315cf541cf78f8da806f34e2403f"
+        "file": "ga4-channels-20261201-20261207-captured-20261208.csv",
+        "sha256": "20afb29c62b046378d7bc360b294ef07f59e8aad9fc70cd4296e9d0b7a2a57d4"
       }
     ],
     "daily": [
@@ -6094,15 +6021,30 @@
           "Referral": 0
         },
         "organic_engaged": 6
+      },
+      {
+        "date": "2026-12-07",
+        "pv": 152,
+        "uv": 62,
+        "new_users": 53,
+        "channels": {
+          "Organic Search": 28,
+          "Direct": 41,
+          "Referral": 1
+        },
+        "organic_engaged": 17
       }
     ]
   },
   "search": {
-    "generated_at": "2026-12-07T21:25:35+08:00",
+    "generated_at": "2026-12-08T10:05:32+08:00",
     "baidu_status": {
-      "status": "success",
-      "checked_at": "2026-12-07T10:05:06+08:00",
-      "last_successful_capture_at": "2026-12-07T10:04:24+08:00"
+      "status": "failed",
+      "checked_at": "2026-12-08T10:05:32+08:00",
+      "last_successful_capture_at": "2026-12-07T10:04:24+08:00",
+      "target_date": "2026-12-07",
+      "failure_kind": "overview_export_mismatch",
+      "data_through": "2026-12-06"
     },
     "baidu_daily": [
       {
@@ -6568,10 +6510,10 @@
       }
     ],
     "gsc_status": {
-      "status": "success",
-      "checked_at": "2026-12-07T20:16:52+08:00",
+      "status": "failed",
+      "checked_at": "2026-12-08T10:05:32+08:00",
       "last_successful_capture_at": "2026-12-07T20:13:20+08:00",
-      "data_through": "2026-12-04"
+      "failure_kind": "browser_export_failed"
     },
     "gsc": {
       "mode": "official_browser_export",
