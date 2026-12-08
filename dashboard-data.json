@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:05:32+08:00",
+  "generated_at": "2026-12-08T16:44:54+08:00",
   "site_url": "https://www.linkcrux.com/",
   "traffic_alerts": [
     {
@@ -95,10 +95,10 @@
       "status": "needs_recheck",
       "started_on": "2026-11-17",
       "data_through": "2026-11-23",
-      "title": "谷歌搜索点击周度回升，点击率回落",
-      "period": "11/28–12/04 对比 11/21–27 · 太平洋时间",
-      "fact": "最近七天曝光 981→1,663，点击 14→20，点击率 1.43%→1.20%。相邻两个 14 天曝光 391→2,644，点击 50→34。",
-      "action": "优先挑选高曝光且有业务意图的文章，核对移动端查询、标题摘要和产品页内链。",
+      "title": "谷歌搜索点击增加，曝光回落",
+      "period": "11/30–12/06 对比 11/23–29 · 太平洋时间",
+      "fact": "最近七天曝光 1,650→1,151，点击 12→20，点击率 0.73%→1.74%。",
+      "action": "先找出曝光流失和点击增加最集中的查询与页面，再决定需要调整的摘要和内链。",
       "next_verification": "同页面和设备的点击率、点击与平均位置，以及文章着陆后的业务互动。"
     },
     {
@@ -429,7 +429,7 @@
     "growth_diagnosis": {
       "reviewed_on": "2026-12-08",
       "ga4_through": "2026-12-07",
-      "gsc_through": "2026-12-04",
+      "gsc_through": "2026-12-06",
       "leads_through": "2026-11-18",
       "summary": "12 月 7 日自然搜索从前一天 8 次回到 28 次。最近七天自然搜索 63→138，最近两天谷歌到站仍由 12 次降至 6 次。",
       "boundaries": [
@@ -452,12 +452,12 @@
         },
         {
           "id": "google",
-          "topic": "谷歌搜索点击周度回升，点击率回落",
-          "period": "11/28–12/04 对比 11/21–27 · 太平洋时间",
-          "fact": "最近七天曝光 981→1,663，点击 14→20，点击率 1.43%→1.20%。相邻两个 14 天曝光 391→2,644，点击 50→34。",
-          "interpretation": "近七天曝光增幅高于点击增幅。拉长到 14 天，搜索点击仍低于上期。",
-          "hypothesis": "两期查询、页面与设备构成可能不同，需要用同区间明细复核。",
-          "action": "优先挑选高曝光且有业务意图的文章，核对移动端查询、标题摘要和产品页内链。",
+          "topic": "谷歌搜索点击增加，曝光回落",
+          "period": "11/30–12/06 对比 11/23–29 · 太平洋时间",
+          "fact": "最近七天曝光 1,650→1,151，点击 12→20，点击率 0.73%→1.74%。",
+          "interpretation": "曝光下降约三成，点击和点击率同时上升。应分查询、页面和设备核对曝光损失与点击增长来自哪里。",
+          "hypothesis": "查询和页面构成的变化仍待同口径明细复核。",
+          "action": "先找出曝光流失和点击增加最集中的查询与页面，再决定需要调整的摘要和内链。",
           "validation": "同页面和设备的点击率、点击与平均位置，以及文章着陆后的业务互动。"
         },
         {
@@ -6037,7 +6037,7 @@
     ]
   },
   "search": {
-    "generated_at": "2026-12-08T10:05:32+08:00",
+    "generated_at": "2026-12-08T16:44:54+08:00",
     "baidu_status": {
       "status": "failed",
       "checked_at": "2026-12-08T10:05:32+08:00",
@@ -6510,13 +6510,14 @@
       }
     ],
     "gsc_status": {
-      "status": "failed",
-      "checked_at": "2026-12-08T10:05:32+08:00",
-      "last_successful_capture_at": "2026-12-07T20:13:20+08:00",
-      "failure_kind": "browser_export_failed"
+      "status": "success",
+      "checked_at": "2026-12-08T16:43:20+08:00",
+      "last_successful_capture_at": "2026-12-08T16:42:37+08:00",
+      "data_through": "2026-12-06",
+      "capture_method": "verified_browser_table"
     },
     "gsc": {
-      "mode": "official_browser_export",
+      "mode": "verified_browser_table",
       "search_type": "web",
       "timezone": "America/Los_Angeles",
       "daily": [
@@ -6678,7 +6679,8 @@
           "impressions": 162,
           "ctr": 0.018518518518518517,
           "position": 8.0,
-          "captured_at": "2026-12-07T20:13:20+08:00"
+          "captured_at": "2026-12-08T16:42:37+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-24",
@@ -6686,7 +6688,8 @@
           "impressions": 133,
           "ctr": 0.022556390977443608,
           "position": 8.1,
-          "captured_at": "2026-12-07T20:13:20+08:00"
+          "captured_at": "2026-12-08T16:42:37+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-25",
@@ -6694,7 +6697,8 @@
           "impressions": 146,
           "ctr": 0.00684931506849315,
           "position": 6.2,
-          "captured_at": "2026-12-07T20:13:20+08:00"
+          "captured_at": "2026-12-08T16:42:37+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-26",
@@ -6702,7 +6706,8 @@
           "impressions": 222,
           "ctr": 0.013513513513513514,
           "position": 12.5,
-          "captured_at": "2026-12-07T20:13:20+08:00"
+          "captured_at": "2026-12-08T16:42:37+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-27",
@@ -6710,7 +6715,8 @@
           "impressions": 239,
           "ctr": 0.0041841004184100415,
           "position": 11.4,
-          "captured_at": "2026-12-07T20:13:20+08:00"
+          "captured_at": "2026-12-08T16:42:37+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-28",
@@ -6718,7 +6724,8 @@
           "impressions": 388,
           "ctr": 0.0,
           "position": 11.3,
-          "captured_at": "2026-12-07T20:13:20+08:00"
+          "captured_at": "2026-12-08T16:42:37+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-29",
@@ -6726,7 +6733,8 @@
           "impressions": 360,
           "ctr": 0.002777777777777778,
           "position": 10.7,
-          "captured_at": "2026-12-07T20:13:20+08:00"
+          "captured_at": "2026-12-08T16:42:37+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-30",
@@ -6734,7 +6742,8 @@
           "impressions": 284,
           "ctr": 0.014084507042253521,
           "position": 8.5,
-          "captured_at": "2026-12-07T20:13:20+08:00"
+          "captured_at": "2026-12-08T16:42:37+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-12-01",
@@ -6742,7 +6751,8 @@
           "impressions": 323,
           "ctr": 0.01238390092879257,
           "position": 12.0,
-          "captured_at": "2026-12-07T20:13:20+08:00"
+          "captured_at": "2026-12-08T16:42:37+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-12-02",
@@ -6750,7 +6760,8 @@
           "impressions": 93,
           "ctr": 0.043010752688172046,
           "position": 5.6,
-          "captured_at": "2026-12-07T20:13:20+08:00"
+          "captured_at": "2026-12-08T16:42:37+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-12-03",
@@ -6758,7 +6769,8 @@
           "impressions": 101,
           "ctr": 0.04950495049504951,
           "position": 5.5,
-          "captured_at": "2026-12-07T20:13:20+08:00"
+          "captured_at": "2026-12-08T16:42:37+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-12-04",
@@ -6766,7 +6778,26 @@
           "impressions": 114,
           "ctr": 0.017543859649122806,
           "position": 5.4,
-          "captured_at": "2026-12-07T20:13:20+08:00"
+          "captured_at": "2026-12-08T16:42:37+08:00",
+          "capture_method": "verified_browser_table"
+        },
+        {
+          "date": "2026-12-05",
+          "clicks": 0,
+          "impressions": 68,
+          "ctr": 0.0,
+          "position": 6.6,
+          "captured_at": "2026-12-08T16:42:37+08:00",
+          "capture_method": "verified_browser_table"
+        },
+        {
+          "date": "2026-12-06",
+          "clicks": 1,
+          "impressions": 168,
+          "ctr": 0.005952380952380952,
+          "position": 7.3,
+          "captured_at": "2026-12-08T16:42:37+08:00",
+          "capture_method": "verified_browser_table"
         }
       ]
     },
