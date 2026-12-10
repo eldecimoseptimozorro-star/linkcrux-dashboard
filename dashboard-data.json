@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:43:49+08:00",
+  "generated_at": "2026-12-10T12:15:28+08:00",
   "site_url": "https://www.linkcrux.com/",
   "traffic_alerts": [
     {
@@ -6335,7 +6335,7 @@
     ]
   },
   "search": {
-    "generated_at": "2026-12-10T11:43:49+08:00",
+    "generated_at": "2026-12-10T12:15:28+08:00",
     "baidu_status": {
       "status": "success",
       "checked_at": "2026-12-10T11:13:17+08:00",
@@ -6949,11 +6949,10 @@
     ],
     "gsc_status": {
       "status": "success",
-      "checked_at": "2026-12-10T11:43:32+08:00",
-      "last_successful_capture_at": "2026-12-10T11:13:16+08:00",
-      "data_through": "2026-12-07",
-      "capture_method": "verified_browser_table",
-      "unconfirmed_through": "2026-12-09"
+      "checked_at": "2026-12-10T12:15:27+08:00",
+      "last_successful_capture_at": "2026-12-10T12:15:27+08:00",
+      "data_through": "2026-12-08",
+      "capture_method": "verified_browser_table"
     },
     "gsc": {
       "mode": "verified_browser_table",
@@ -7149,7 +7148,7 @@
           "impressions": 146,
           "ctr": 0.00684931506849315,
           "position": 6.2,
-          "captured_at": "2026-12-10T11:13:16+08:00",
+          "captured_at": "2026-12-10T12:15:27+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -7158,7 +7157,7 @@
           "impressions": 222,
           "ctr": 0.013513513513513514,
           "position": 12.5,
-          "captured_at": "2026-12-10T11:13:16+08:00",
+          "captured_at": "2026-12-10T12:15:27+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -7167,7 +7166,7 @@
           "impressions": 239,
           "ctr": 0.0041841004184100415,
           "position": 11.4,
-          "captured_at": "2026-12-10T11:13:16+08:00",
+          "captured_at": "2026-12-10T12:15:27+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -7176,7 +7175,7 @@
           "impressions": 388,
           "ctr": 0.0,
           "position": 11.3,
-          "captured_at": "2026-12-10T11:13:16+08:00",
+          "captured_at": "2026-12-10T12:15:27+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -7185,7 +7184,7 @@
           "impressions": 360,
           "ctr": 0.002777777777777778,
           "position": 10.7,
-          "captured_at": "2026-12-10T11:13:16+08:00",
+          "captured_at": "2026-12-10T12:15:27+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -7194,7 +7193,7 @@
           "impressions": 284,
           "ctr": 0.014084507042253521,
           "position": 8.5,
-          "captured_at": "2026-12-10T11:13:16+08:00",
+          "captured_at": "2026-12-10T12:15:27+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -7203,7 +7202,7 @@
           "impressions": 323,
           "ctr": 0.01238390092879257,
           "position": 12.0,
-          "captured_at": "2026-12-10T11:13:16+08:00",
+          "captured_at": "2026-12-10T12:15:27+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -7212,7 +7211,7 @@
           "impressions": 93,
           "ctr": 0.043010752688172046,
           "position": 5.6,
-          "captured_at": "2026-12-10T11:13:16+08:00",
+          "captured_at": "2026-12-10T12:15:27+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -7221,7 +7220,7 @@
           "impressions": 101,
           "ctr": 0.04950495049504951,
           "position": 5.5,
-          "captured_at": "2026-12-10T11:13:16+08:00",
+          "captured_at": "2026-12-10T12:15:27+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -7230,7 +7229,7 @@
           "impressions": 114,
           "ctr": 0.017543859649122806,
           "position": 5.4,
-          "captured_at": "2026-12-10T11:13:16+08:00",
+          "captured_at": "2026-12-10T12:15:27+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -7239,7 +7238,7 @@
           "impressions": 68,
           "ctr": 0.0,
           "position": 6.6,
-          "captured_at": "2026-12-10T11:13:16+08:00",
+          "captured_at": "2026-12-10T12:15:27+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -7248,7 +7247,7 @@
           "impressions": 168,
           "ctr": 0.005952380952380952,
           "position": 7.3,
-          "captured_at": "2026-12-10T11:13:16+08:00",
+          "captured_at": "2026-12-10T12:15:27+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -7257,7 +7256,16 @@
           "impressions": 119,
           "ctr": 0.025210084033613446,
           "position": 7.1,
-          "captured_at": "2026-12-10T11:13:16+08:00",
+          "captured_at": "2026-12-10T12:15:27+08:00",
+          "capture_method": "verified_browser_table"
+        },
+        {
+          "date": "2026-12-08",
+          "clicks": 1,
+          "impressions": 451,
+          "ctr": 0.0022172949002217295,
+          "position": 5.3,
+          "captured_at": "2026-12-10T12:15:27+08:00",
           "capture_method": "verified_browser_table"
         }
       ]
