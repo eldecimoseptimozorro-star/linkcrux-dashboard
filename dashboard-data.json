@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:13:48+08:00",
+  "generated_at": "2026-12-10T11:43:49+08:00",
   "site_url": "https://www.linkcrux.com/",
   "traffic_alerts": [
     {
@@ -6335,7 +6335,7 @@
     ]
   },
   "search": {
-    "generated_at": "2026-12-10T11:13:48+08:00",
+    "generated_at": "2026-12-10T11:43:49+08:00",
     "baidu_status": {
       "status": "success",
       "checked_at": "2026-12-10T11:13:17+08:00",
@@ -6729,9 +6729,9 @@
     ],
     "bing_status": {
       "status": "manual_verified",
-      "checked_at": "2026-12-10T11:13:17+08:00",
-      "last_successful_capture_at": "2026-12-10T11:13:16+08:00",
-      "data_through": "2026-12-07",
+      "checked_at": "2026-12-10T11:42:33+08:00",
+      "last_successful_capture_at": "2026-12-10T11:41:22+08:00",
+      "data_through": "2026-12-08",
       "report_range_end": "2026-12-09",
       "capture_method": "official_browser_export"
     },
@@ -6744,7 +6744,7 @@
         "clicks": 0,
         "impressions": 0,
         "ctr": null,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6754,7 +6754,7 @@
         "clicks": 12,
         "impressions": 90,
         "ctr": 0.13333333333333333,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6764,7 +6764,7 @@
         "clicks": 6,
         "impressions": 42,
         "ctr": 0.14285714285714285,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6774,7 +6774,7 @@
         "clicks": 8,
         "impressions": 44,
         "ctr": 0.18181818181818182,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6784,7 +6784,7 @@
         "clicks": 6,
         "impressions": 43,
         "ctr": 0.13953488372093023,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6794,7 +6794,7 @@
         "clicks": 6,
         "impressions": 58,
         "ctr": 0.10344827586206896,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6804,7 +6804,7 @@
         "clicks": 8,
         "impressions": 73,
         "ctr": 0.1095890410958904,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6814,7 +6814,7 @@
         "clicks": 6,
         "impressions": 109,
         "ctr": 0.05504587155963303,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6824,7 +6824,7 @@
         "clicks": 2,
         "impressions": 49,
         "ctr": 0.04081632653061224,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6834,7 +6834,7 @@
         "clicks": 1,
         "impressions": 30,
         "ctr": 0.03333333333333333,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6844,7 +6844,7 @@
         "clicks": 0,
         "impressions": 14,
         "ctr": 0.0,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6854,7 +6854,7 @@
         "clicks": 4,
         "impressions": 60,
         "ctr": 0.06666666666666667,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6864,7 +6864,7 @@
         "clicks": 5,
         "impressions": 58,
         "ctr": 0.08620689655172414,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6874,7 +6874,7 @@
         "clicks": 4,
         "impressions": 36,
         "ctr": 0.1111111111111111,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6884,7 +6884,7 @@
         "clicks": 3,
         "impressions": 60,
         "ctr": 0.05,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6894,7 +6894,7 @@
         "clicks": 4,
         "impressions": 53,
         "ctr": 0.07547169811320754,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6904,7 +6904,7 @@
         "clicks": 20,
         "impressions": 114,
         "ctr": 0.17543859649122806,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6914,7 +6914,7 @@
         "clicks": 6,
         "impressions": 40,
         "ctr": 0.15,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6924,7 +6924,7 @@
         "clicks": 13,
         "impressions": 93,
         "ctr": 0.13978494623655913,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
       },
       {
         "engine": "bing",
@@ -6934,15 +6934,26 @@
         "clicks": 20,
         "impressions": 96,
         "ctr": 0.20833333333333334,
-        "captured_at": "2026-12-10T11:13:16+08:00"
+        "captured_at": "2026-12-10T11:41:22+08:00"
+      },
+      {
+        "engine": "bing",
+        "device": "all",
+        "period": "day",
+        "date": "2026-12-08",
+        "clicks": 12,
+        "impressions": 85,
+        "ctr": 0.1411764705882353,
+        "captured_at": "2026-12-10T11:41:22+08:00"
       }
     ],
     "gsc_status": {
       "status": "success",
-      "checked_at": "2026-12-10T11:13:17+08:00",
+      "checked_at": "2026-12-10T11:43:32+08:00",
       "last_successful_capture_at": "2026-12-10T11:13:16+08:00",
       "data_through": "2026-12-07",
-      "capture_method": "verified_browser_table"
+      "capture_method": "verified_browser_table",
+      "unconfirmed_through": "2026-12-09"
     },
     "gsc": {
       "mode": "verified_browser_table",
