@@ -1,51 +1,47 @@
 {
-  "generated_at": "2026-12-08T16:44:54+08:00",
+  "generated_at": "2026-12-10T11:13:48+08:00",
   "site_url": "https://www.linkcrux.com/",
   "traffic_alerts": [
     {
-      "id": "google-2-2026-12-05",
-      "metric": "google",
-      "label": "谷歌到站",
+      "id": "pv-28-2026-12-09",
+      "metric": "pv",
+      "label": "全站浏览量",
       "unit": "次",
-      "days": 2,
+      "days": 28,
       "current": {
-        "start": "2026-12-06",
-        "end": "2026-12-07",
-        "total": 6
+        "start": "2026-11-12",
+        "end": "2026-12-09",
+        "total": 3736
       },
       "previous": {
-        "start": "2026-12-04",
-        "end": "2026-12-05",
-        "total": 12
+        "start": "2026-10-15",
+        "end": "2026-11-11",
+        "total": 5731
       },
-      "same_weekdays": {
-        "start": "2026-11-29",
-        "end": "2026-11-30",
-        "total": 10
-      },
-      "drop_pct": 50.0,
+      "platform_metric": null,
+      "drop_pct": 34.8,
       "severe": false,
       "basis_days": 1,
-      "next_step": "核对 GA4 谷歌来源、落地页及 GSC 对应日期的点击。"
+      "next_step": "拆分主要渠道和页面，核对活动记录及流量入口。"
     },
     {
       "id": "baidu-14-2026-12-01",
       "metric": "baidu",
-      "label": "百度到站",
+      "label": "百度自然搜索到站",
       "unit": "次",
       "days": 14,
       "current": {
-        "start": "2026-11-24",
-        "end": "2026-12-07",
+        "start": "2026-11-26",
+        "end": "2026-12-09",
         "total": 23
       },
       "previous": {
-        "start": "2026-11-10",
-        "end": "2026-11-23",
-        "total": 106
+        "start": "2026-11-12",
+        "end": "2026-11-25",
+        "total": 80
       },
-      "same_weekdays": null,
-      "drop_pct": 78.3,
+      "platform_metric": "organic_sessions",
+      "drop_pct": 71.2,
       "severe": true,
       "basis_days": 1,
       "next_step": "核对 GA4 百度自然搜索及引荐，并复查品牌词和百度站长日报。"
@@ -57,17 +53,17 @@
       "unit": "次",
       "days": 14,
       "current": {
-        "start": "2026-11-24",
-        "end": "2026-12-07",
-        "total": 1330
+        "start": "2026-11-26",
+        "end": "2026-12-09",
+        "total": 1312
       },
       "previous": {
-        "start": "2026-11-10",
-        "end": "2026-11-23",
-        "total": 3542
+        "start": "2026-11-12",
+        "end": "2026-11-25",
+        "total": 2424
       },
-      "same_weekdays": null,
-      "drop_pct": 62.5,
+      "platform_metric": null,
+      "drop_pct": 45.9,
       "severe": false,
       "basis_days": 1,
       "next_step": "拆分主要渠道和页面，核对活动记录及流量入口。"
@@ -95,17 +91,17 @@
       "status": "needs_recheck",
       "started_on": "2026-11-17",
       "data_through": "2026-11-23",
-      "title": "谷歌搜索点击增加，曝光回落",
-      "period": "11/30–12/06 对比 11/23–29 · 太平洋时间",
-      "fact": "最近七天曝光 1,650→1,151，点击 12→20，点击率 0.73%→1.74%。",
-      "action": "先找出曝光流失和点击增加最集中的查询与页面，再决定需要调整的摘要和内链。",
+      "title": "谷歌曝光增加，点击减少",
+      "period": "11/23–12/06 对比 11/09–11/22 · 太平洋时间",
+      "fact": "两个 14 天完整区间，曝光 430→2,801，点击 39→32，点击率 9.07%→1.14%。",
+      "action": "按查询、页面和设备核对新增曝光与点击变化。",
       "next_verification": "同页面和设备的点击率、点击与平均位置，以及文章着陆后的业务互动。"
     },
     {
       "id": "baidu_pc_zero_2026-12-02",
       "source": "baidu_pc",
       "priority": "P1",
-      "status": "open",
+      "status": "needs_recheck",
       "started_on": "2026-12-02",
       "data_through": "2026-12-06",
       "consecutive_days": 5,
@@ -118,8 +114,8 @@
   ],
   "time_policy": {
     "timezone": "Asia/Shanghai",
-    "statistics_through": "2026-12-07",
-    "default_period": 7,
+    "statistics_through": "2026-12-09",
+    "default_period": 28,
     "rolling_days": [
       7,
       14,
@@ -181,29 +177,30 @@
     ]
   },
   "leads": {
-    "mode": "user_provided_csv",
-    "source_label": "线索总表汇总",
+    "mode": "crm_verified_aggregate",
+    "source_label": "销售易 CRM · 线上-官网",
     "date_start": "2026-10-14",
-    "date_end": "2026-11-18",
-    "data_as_of": "2026-11-18",
-    "imported_at": "2026-11-19T14:23:51+08:00",
-    "source_extracted_at": null,
+    "date_end": "2026-12-09",
+    "data_as_of": "2026-12-09",
+    "imported_at": "2026-12-10T11:13:16+08:00",
+    "source_extracted_at": "2026-12-10T11:06:06+08:00",
     "valid_stages": [
       "MQL",
       "SQL",
       "OPP"
     ],
     "automatically_connected": false,
-    "reconciliation": "aggregate_files_match_user_report",
-    "calendar_days": 36,
-    "reported_day_count": 20,
-    "unlisted_day_count": 16,
-    "qualification_basis": "创建日分组，按本次表内阶段判断；后续阶段变化需重导",
-    "unlisted_dates_policy": "keep_missing_no_zero_fill",
+    "reconciliation": "crm_admin_inclusive_export_reconciled",
+    "calendar_days": 57,
+    "reported_day_count": 57,
+    "unlisted_day_count": 0,
+    "qualification_basis": "按 CRM 创建日归档，有效性使用查询时的 MQL / SQL / OPP 阶段",
+    "unlisted_dates_policy": "verified_complete_days_only",
+    "uploader_scoped": true,
     "totals": {
-      "website": 8,
-      "qualified": 0,
-      "all_sources": 262
+      "website": 30,
+      "qualified": 3,
+      "all_sources": 108
     },
     "daily": [
       {
@@ -222,6 +219,16 @@
         "qualified": 0
       },
       {
+        "date": "2026-10-17",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-10-18",
+        "website": 0,
+        "qualified": 0
+      },
+      {
         "date": "2026-10-19",
         "website": 0,
         "qualified": 0
@@ -232,8 +239,28 @@
         "qualified": 0
       },
       {
+        "date": "2026-10-21",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-10-22",
+        "website": 0,
+        "qualified": 0
+      },
+      {
         "date": "2026-10-23",
-        "website": 1,
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-10-24",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-10-25",
+        "website": 0,
         "qualified": 0
       },
       {
@@ -248,7 +275,7 @@
       },
       {
         "date": "2026-10-28",
-        "website": 1,
+        "website": 0,
         "qualified": 0
       },
       {
@@ -262,18 +289,23 @@
         "qualified": 0
       },
       {
+        "date": "2026-10-31",
+        "website": 0,
+        "qualified": 0
+      },
+      {
         "date": "2026-11-01",
         "website": 0,
         "qualified": 0
       },
       {
         "date": "2026-11-02",
-        "website": 2,
+        "website": 0,
         "qualified": 0
       },
       {
         "date": "2026-11-03",
-        "website": 1,
+        "website": 0,
         "qualified": 0
       },
       {
@@ -287,13 +319,58 @@
         "qualified": 0
       },
       {
+        "date": "2026-11-06",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-07",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-08",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-09",
+        "website": 0,
+        "qualified": 0
+      },
+      {
         "date": "2026-11-10",
-        "website": 1,
+        "website": 0,
         "qualified": 0
       },
       {
         "date": "2026-11-11",
-        "website": 2,
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-12",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-13",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-14",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-15",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-16",
+        "website": 0,
         "qualified": 0
       },
       {
@@ -305,34 +382,125 @@
         "date": "2026-11-18",
         "website": 0,
         "qualified": 0
+      },
+      {
+        "date": "2026-11-19",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-20",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-21",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-22",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-23",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-24",
+        "website": 25,
+        "qualified": 3
+      },
+      {
+        "date": "2026-11-25",
+        "website": 1,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-26",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-27",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-28",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-29",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-11-30",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-01",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-02",
+        "website": 2,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-03",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-04",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-05",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-06",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-07",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-08",
+        "website": 1,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-09",
+        "website": 1,
+        "qualified": 0
       }
     ],
     "source_shares": [
       {
         "label": "官网",
-        "share": 0.030534351145038167
-      },
-      {
-        "label": "活动",
-        "share": 0.8664122137404581
-      },
-      {
-        "label": "电销",
-        "share": 0.04961832061068702
-      },
-      {
-        "label": "未知",
-        "share": 0.03816793893129771
-      },
-      {
-        "label": "引荐",
-        "share": 0.011450381679389313
-      },
-      {
-        "label": "公众号",
-        "share": 0.003816793893129771
+        "share": 0.2777777777777778
       }
-    ]
+    ],
+    "import_batch": {
+      "date": "2026-11-24",
+      "website": 25,
+      "earlier_uploads": 25
+    },
+    "days_behind": 0
   },
   "analysis_review": {
     "reviewed_on": "2026-11-24",
@@ -430,8 +598,8 @@
       "reviewed_on": "2026-12-08",
       "ga4_through": "2026-12-07",
       "gsc_through": "2026-12-06",
-      "leads_through": "2026-11-18",
-      "summary": "12 月 7 日自然搜索从前一天 8 次回到 28 次。最近七天自然搜索 63→138，最近两天谷歌到站仍由 12 次降至 6 次。",
+      "leads_through": "2026-12-07",
+      "summary": "近 28 天自然搜索会话 477→469，基本持平。近 14 天百度自然搜索到站 98→23。CRM 线索已核对至 12 月 7 日。",
       "boundaries": [
         "这是有日期的固定复盘，独立于全局筛选；新数据需重新计算并审核结论，不能只更新复盘日期。",
         "不把滚动14天连续观测当多份独立样本；以非重叠完整7天与14天确认变化。",
@@ -452,45 +620,45 @@
         },
         {
           "id": "google",
-          "topic": "谷歌搜索点击增加，曝光回落",
-          "period": "11/30–12/06 对比 11/23–29 · 太平洋时间",
-          "fact": "最近七天曝光 1,650→1,151，点击 12→20，点击率 0.73%→1.74%。",
-          "interpretation": "曝光下降约三成，点击和点击率同时上升。应分查询、页面和设备核对曝光损失与点击增长来自哪里。",
+          "topic": "谷歌曝光增加，点击减少",
+          "period": "11/23–12/06 对比 11/09–11/22 · 太平洋时间",
+          "fact": "两个 14 天完整区间，曝光 430→2,801，点击 39→32，点击率 9.07%→1.14%。",
+          "interpretation": "28 天对照日表待补。",
           "hypothesis": "查询和页面构成的变化仍待同口径明细复核。",
-          "action": "先找出曝光流失和点击增加最集中的查询与页面，再决定需要调整的摘要和内链。",
+          "action": "按查询、页面和设备核对新增曝光与点击变化。",
           "validation": "同页面和设备的点击率、点击与平均位置，以及文章着陆后的业务互动。"
         },
         {
           "id": "acquisition",
-          "topic": "自然搜索单日回升，谷歌两日到站仍低",
-          "period": "12/01–07 对比 11/24–30",
-          "fact": "近七天浏览量 585→745，自然搜索会话 63→138。12 月 7 日自然搜索 28 次，较前一日增加 20 次。",
-          "interpretation": "最近两天自然搜索 34→36，谷歌到站 12→6。谷歌 12 月 7 日恢复到站，持续性待复核。",
+          "topic": "近 28 天自然搜索基本持平",
+          "period": "11/10–12/07 对比 10/13–11/09 · 北京时间",
+          "fact": "两组 28 个完整日，自然搜索会话 477→469（−1.7%）。",
+          "interpretation": "短窗口波动保留在日趋势，SEO 方向以 28 天为主。",
           "hypothesis": "谷歌落地页及 Google 搜索对应日期的点击变化待核验。",
-          "action": "比较两周主要搜索落地页，核对产品、案例及招聘页各自的互动变化。",
+          "action": "逐渠道核对同长度周期的自然搜索到站，拆分落地页与站长点击。",
           "validation": "同星期自然搜索会话、业务落地页互动和新访客。"
         },
         {
           "id": "bing_referral_decline",
           "platform": "bing",
-          "status": "到站周度回升 · 站长数据待补",
-          "topic": "必应到站回升，主要来自引荐",
-          "period": "GA4 12/01–07 对比 11/24–30 · 站长数据截至 11/28",
-          "fact": "GA4 必应到站 21→63，其中引荐 20→56，自然搜索 1→7。12 月 7 日的 18 次到站均为引荐。",
-          "interpretation": "净增加的 42 次到站中，36 次来自引荐。",
-          "hypothesis": "站长日表截至 11/28，首页和招聘页的搜索点击近况仍待官网资源的官方报表核验。",
-          "action": "补齐站长日表后按同星期复查首页和招聘页，并对照移动端和桌面端。",
-          "validation": "首页和招聘页同星期曝光、点击率、点击及排名，GA4 必应到站连续变化。"
+          "status": "综合搜索点击回升 · 网页明细待拆",
+          "topic": "必应综合点击与引荐到站均回升",
+          "period": "11/30–12/06 对比 11/23–11/29",
+          "fact": "必应站长综合曝光 393→454、点击 27→55。同期 GA4 必应引荐 20→42，自然搜索 3→7。",
+          "interpretation": "GA4 净增 26 次必应到站，其中 22 次来自引荐。",
+          "hypothesis": "首页和招聘页分别贡献多少网页搜索点击仍待核验。",
+          "action": "复查首页、招聘页的 Web 点击、查询和设备，另用 GA4 着陆页核对引荐。",
+          "validation": "按同星期复核两页曝光、点击率、点击及排名，补足 14 或 28 天完整对照。"
         },
         {
           "id": "content_conversion",
-          "topic": "博客已有搜索触达，线索贡献未证实",
-          "period": "博客GSC 11/17–23 对比 11/10–16 · 线索截至11/18",
-          "fact": "文章详情页合计曝光119→299，点击2→0。官网新增8条，按快照MQL/SQL/OPP为0条，官网占全来源3.1%。",
-          "interpretation": "已有博客搜索触达和官网进线，但现有数据不能证明这些线索来自博客，也不能证明已形成有效线索增长。",
-          "hypothesis": "内容意图、文章到业务页承接和销售跟进阶段都可能影响结果；友链、小红书缺少对应链接与咨询关联，无法排序获客贡献。",
-          "action": "先核对高曝光零点击文章的查询意图和摘要，再用着陆互动及真实提交验证。",
-          "validation": "文章着陆→业务页→提交成功→MQL/SQL/OPP；线索以新汇总修订，未连接飞书时不推进截止日。"
+          "topic": "官网线索已更新，博客归因待核",
+          "period": "10/14–12/07 · CRM 创建日",
+          "fact": "按原始上传人筛选后，官网录入 28 条，有效 3 条。11 月 24 日集中入库 25 条，原始上传日期均更早。",
+          "interpretation": "CRM 创建日期可用于对账，营销获客时间待按原始线索日期核对。",
+          "hypothesis": "访问、咨询成功和 CRM 线索之间的关联待核。",
+          "action": "先核实原始获客日期，再关联咨询记录与线索来源。",
+          "validation": "保留 CRM 独立截止日，核对录入批次、原始日期及有效阶段。"
         }
       ]
     }
@@ -507,13 +675,13 @@
       "unit": "sessions",
       "sync_status": {
         "status": "success",
-        "checked_at": "2026-12-08T10:04:03+08:00",
-        "last_successful_capture_at": "2026-12-08T10:02:18+08:00",
-        "target_date": "2026-12-07",
-        "data_through": "2026-12-07"
+        "checked_at": "2026-12-10T11:13:16+08:00",
+        "last_successful_capture_at": "2026-12-10T11:13:16+08:00",
+        "target_date": "2026-12-09",
+        "data_through": "2026-12-09"
       },
       "data_start": "2026-09-15",
-      "data_end": "2026-12-07",
+      "data_end": "2026-12-09",
       "platforms": [
         {
           "id": "baidu",
@@ -4994,7 +5162,113 @@
               "referral_sessions": 1
             },
             "other": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-08",
+          "platforms": {
+            "baidu": {
+              "sessions": 3,
+              "engaged": 3,
+              "organic_sessions": 1,
+              "referral_sessions": 2
+            },
+            "google": {
+              "sessions": 8,
+              "engaged": 5,
+              "organic_sessions": 8,
+              "referral_sessions": 0
+            },
+            "bing": {
+              "sessions": 13,
+              "engaged": 7,
+              "organic_sessions": 1,
+              "referral_sessions": 12
+            },
+            "other_search": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "ai": {
+              "sessions": 1,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 1
+            },
+            "direct": {
+              "sessions": 24,
+              "engaged": 8,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "other_referral": {
               "sessions": 2,
+              "engaged": 2,
+              "organic_sessions": 0,
+              "referral_sessions": 2
+            },
+            "other": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            }
+          }
+        },
+        {
+          "date": "2026-12-09",
+          "platforms": {
+            "baidu": {
+              "sessions": 7,
+              "engaged": 1,
+              "organic_sessions": 3,
+              "referral_sessions": 4
+            },
+            "google": {
+              "sessions": 5,
+              "engaged": 2,
+              "organic_sessions": 5,
+              "referral_sessions": 0
+            },
+            "bing": {
+              "sessions": 8,
+              "engaged": 4,
+              "organic_sessions": 0,
+              "referral_sessions": 8
+            },
+            "other_search": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "ai": {
+              "sessions": 0,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "direct": {
+              "sessions": 30,
+              "engaged": 6,
+              "organic_sessions": 0,
+              "referral_sessions": 0
+            },
+            "other_referral": {
+              "sessions": 1,
+              "engaged": 0,
+              "organic_sessions": 0,
+              "referral_sessions": 1
+            },
+            "other": {
+              "sessions": 3,
               "engaged": 0,
               "organic_sessions": 0,
               "referral_sessions": 0
@@ -5006,23 +5280,23 @@
     "scheduled_collection": true,
     "sync_status": {
       "status": "success",
-      "checked_at": "2026-12-08T10:04:03+08:00",
-      "last_successful_capture_at": "2026-12-08T10:02:18+08:00",
-      "target_date": "2026-12-07",
-      "data_through": "2026-12-07"
+      "checked_at": "2026-12-10T11:13:16+08:00",
+      "last_successful_capture_at": "2026-12-10T11:13:16+08:00",
+      "target_date": "2026-12-09",
+      "data_through": "2026-12-09"
     },
-    "last_successful_capture_at": "2026-12-08T10:02:18+08:00",
+    "last_successful_capture_at": "2026-12-10T11:13:16+08:00",
     "data_start": "2026-09-15",
-    "data_end": "2026-12-07",
+    "data_end": "2026-12-09",
     "channel_report_complete": true,
     "sources": [
       {
-        "file": "ga4-visits-20261201-20261207-captured-20261208.csv",
-        "sha256": "f6ab4181afe3cae94cf56293763e164865cd41f106112e2df3362d8d812501c5"
+        "file": "ga4-visits-20261203-20261209-captured-20261210.csv",
+        "sha256": "d0df837c0135b97452ed1fea616e524e672a300205b990f3164ad73bc635d772"
       },
       {
-        "file": "ga4-channels-20261201-20261207-captured-20261208.csv",
-        "sha256": "20afb29c62b046378d7bc360b294ef07f59e8aad9fc70cd4296e9d0b7a2a57d4"
+        "file": "ga4-channels-20261203-20261209-captured-20261210.csv",
+        "sha256": "1eefd82d6e04ef0e926e3539f9be35fbc22b6855787dceb0fcbb5935a45ace0e"
       }
     ],
     "daily": [
@@ -6033,18 +6307,39 @@
           "Referral": 1
         },
         "organic_engaged": 17
+      },
+      {
+        "date": "2026-12-08",
+        "pv": 132,
+        "uv": 45,
+        "new_users": 32,
+        "channels": {
+          "Organic Search": 26,
+          "Direct": 24,
+          "Referral": 1
+        },
+        "organic_engaged": 17
+      },
+      {
+        "date": "2026-12-09",
+        "pv": 78,
+        "uv": 46,
+        "new_users": 33,
+        "channels": {
+          "Organic Search": 20,
+          "Direct": 30,
+          "Referral": 1
+        },
+        "organic_engaged": 7
       }
     ]
   },
   "search": {
-    "generated_at": "2026-12-08T16:44:54+08:00",
+    "generated_at": "2026-12-10T11:13:48+08:00",
     "baidu_status": {
-      "status": "failed",
-      "checked_at": "2026-12-08T10:05:32+08:00",
-      "last_successful_capture_at": "2026-12-07T10:04:24+08:00",
-      "target_date": "2026-12-07",
-      "failure_kind": "overview_export_mismatch",
-      "data_through": "2026-12-06"
+      "status": "success",
+      "checked_at": "2026-12-10T11:13:17+08:00",
+      "last_successful_capture_at": "2026-12-10T11:13:16+08:00"
     },
     "baidu_daily": [
       {
@@ -6326,6 +6621,36 @@
         "impressions": 0,
         "ctr": null,
         "captured_at": "2026-12-07T10:01:36+08:00"
+      },
+      {
+        "engine": "baidu",
+        "device": "pc",
+        "period": "day",
+        "date": "2026-12-07",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "captured_at": "2026-12-10T11:13:16+08:00"
+      },
+      {
+        "engine": "baidu",
+        "device": "pc",
+        "period": "day",
+        "date": "2026-12-08",
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0.0,
+        "captured_at": "2026-12-10T11:13:16+08:00"
+      },
+      {
+        "engine": "baidu",
+        "device": "pc",
+        "period": "day",
+        "date": "2026-12-09",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "captured_at": "2026-12-10T11:13:16+08:00"
       }
     ],
     "baidu_period_snapshots": [
@@ -6404,9 +6729,11 @@
     ],
     "bing_status": {
       "status": "manual_verified",
-      "checked_at": "2026-12-01T10:32:24+08:00",
-      "last_successful_capture_at": "2026-12-01T10:30:18.180+08:00",
-      "data_through": "2026-11-28"
+      "checked_at": "2026-12-10T11:13:17+08:00",
+      "last_successful_capture_at": "2026-12-10T11:13:16+08:00",
+      "data_through": "2026-12-07",
+      "report_range_end": "2026-12-09",
+      "capture_method": "official_browser_export"
     },
     "bing_daily": [
       {
@@ -6416,7 +6743,8 @@
         "date": "2026-11-18",
         "clicks": 0,
         "impressions": 0,
-        "captured_at": "2026-12-01T10:30:18.180+08:00"
+        "ctr": null,
+        "captured_at": "2026-12-10T11:13:16+08:00"
       },
       {
         "engine": "bing",
@@ -6425,7 +6753,8 @@
         "date": "2026-11-19",
         "clicks": 12,
         "impressions": 90,
-        "captured_at": "2026-12-01T10:30:18.180+08:00"
+        "ctr": 0.13333333333333333,
+        "captured_at": "2026-12-10T11:13:16+08:00"
       },
       {
         "engine": "bing",
@@ -6434,7 +6763,8 @@
         "date": "2026-11-20",
         "clicks": 6,
         "impressions": 42,
-        "captured_at": "2026-12-01T10:30:18.180+08:00"
+        "ctr": 0.14285714285714285,
+        "captured_at": "2026-12-10T11:13:16+08:00"
       },
       {
         "engine": "bing",
@@ -6443,7 +6773,8 @@
         "date": "2026-11-21",
         "clicks": 8,
         "impressions": 44,
-        "captured_at": "2026-12-01T10:30:18.180+08:00"
+        "ctr": 0.18181818181818182,
+        "captured_at": "2026-12-10T11:13:16+08:00"
       },
       {
         "engine": "bing",
@@ -6452,7 +6783,8 @@
         "date": "2026-11-22",
         "clicks": 6,
         "impressions": 43,
-        "captured_at": "2026-12-01T10:30:18.180+08:00"
+        "ctr": 0.13953488372093023,
+        "captured_at": "2026-12-10T11:13:16+08:00"
       },
       {
         "engine": "bing",
@@ -6461,7 +6793,8 @@
         "date": "2026-11-23",
         "clicks": 6,
         "impressions": 58,
-        "captured_at": "2026-12-01T10:30:18.180+08:00"
+        "ctr": 0.10344827586206896,
+        "captured_at": "2026-12-10T11:13:16+08:00"
       },
       {
         "engine": "bing",
@@ -6470,7 +6803,8 @@
         "date": "2026-11-24",
         "clicks": 8,
         "impressions": 73,
-        "captured_at": "2026-12-01T10:30:18.180+08:00"
+        "ctr": 0.1095890410958904,
+        "captured_at": "2026-12-10T11:13:16+08:00"
       },
       {
         "engine": "bing",
@@ -6479,7 +6813,8 @@
         "date": "2026-11-25",
         "clicks": 6,
         "impressions": 109,
-        "captured_at": "2026-12-01T10:30:18.180+08:00"
+        "ctr": 0.05504587155963303,
+        "captured_at": "2026-12-10T11:13:16+08:00"
       },
       {
         "engine": "bing",
@@ -6488,7 +6823,8 @@
         "date": "2026-11-26",
         "clicks": 2,
         "impressions": 49,
-        "captured_at": "2026-12-01T10:30:18.180+08:00"
+        "ctr": 0.04081632653061224,
+        "captured_at": "2026-12-10T11:13:16+08:00"
       },
       {
         "engine": "bing",
@@ -6497,7 +6833,8 @@
         "date": "2026-11-27",
         "clicks": 1,
         "impressions": 30,
-        "captured_at": "2026-12-01T10:30:18.180+08:00"
+        "ctr": 0.03333333333333333,
+        "captured_at": "2026-12-10T11:13:16+08:00"
       },
       {
         "engine": "bing",
@@ -6506,14 +6843,105 @@
         "date": "2026-11-28",
         "clicks": 0,
         "impressions": 14,
-        "captured_at": "2026-12-01T10:30:18.180+08:00"
+        "ctr": 0.0,
+        "captured_at": "2026-12-10T11:13:16+08:00"
+      },
+      {
+        "engine": "bing",
+        "device": "all",
+        "period": "day",
+        "date": "2026-11-29",
+        "clicks": 4,
+        "impressions": 60,
+        "ctr": 0.06666666666666667,
+        "captured_at": "2026-12-10T11:13:16+08:00"
+      },
+      {
+        "engine": "bing",
+        "device": "all",
+        "period": "day",
+        "date": "2026-11-30",
+        "clicks": 5,
+        "impressions": 58,
+        "ctr": 0.08620689655172414,
+        "captured_at": "2026-12-10T11:13:16+08:00"
+      },
+      {
+        "engine": "bing",
+        "device": "all",
+        "period": "day",
+        "date": "2026-12-01",
+        "clicks": 4,
+        "impressions": 36,
+        "ctr": 0.1111111111111111,
+        "captured_at": "2026-12-10T11:13:16+08:00"
+      },
+      {
+        "engine": "bing",
+        "device": "all",
+        "period": "day",
+        "date": "2026-12-02",
+        "clicks": 3,
+        "impressions": 60,
+        "ctr": 0.05,
+        "captured_at": "2026-12-10T11:13:16+08:00"
+      },
+      {
+        "engine": "bing",
+        "device": "all",
+        "period": "day",
+        "date": "2026-12-03",
+        "clicks": 4,
+        "impressions": 53,
+        "ctr": 0.07547169811320754,
+        "captured_at": "2026-12-10T11:13:16+08:00"
+      },
+      {
+        "engine": "bing",
+        "device": "all",
+        "period": "day",
+        "date": "2026-12-04",
+        "clicks": 20,
+        "impressions": 114,
+        "ctr": 0.17543859649122806,
+        "captured_at": "2026-12-10T11:13:16+08:00"
+      },
+      {
+        "engine": "bing",
+        "device": "all",
+        "period": "day",
+        "date": "2026-12-05",
+        "clicks": 6,
+        "impressions": 40,
+        "ctr": 0.15,
+        "captured_at": "2026-12-10T11:13:16+08:00"
+      },
+      {
+        "engine": "bing",
+        "device": "all",
+        "period": "day",
+        "date": "2026-12-06",
+        "clicks": 13,
+        "impressions": 93,
+        "ctr": 0.13978494623655913,
+        "captured_at": "2026-12-10T11:13:16+08:00"
+      },
+      {
+        "engine": "bing",
+        "device": "all",
+        "period": "day",
+        "date": "2026-12-07",
+        "clicks": 20,
+        "impressions": 96,
+        "ctr": 0.20833333333333334,
+        "captured_at": "2026-12-10T11:13:16+08:00"
       }
     ],
     "gsc_status": {
       "status": "success",
-      "checked_at": "2026-12-08T16:43:20+08:00",
-      "last_successful_capture_at": "2026-12-08T16:42:37+08:00",
-      "data_through": "2026-12-06",
+      "checked_at": "2026-12-10T11:13:17+08:00",
+      "last_successful_capture_at": "2026-12-10T11:13:16+08:00",
+      "data_through": "2026-12-07",
       "capture_method": "verified_browser_table"
     },
     "gsc": {
@@ -6575,7 +7003,8 @@
           "impressions": 32,
           "ctr": 0.125,
           "position": 7.1,
-          "captured_at": "2026-11-26T10:06:44.079+08:00"
+          "captured_at": "2026-12-10T11:13:16+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-11",
@@ -6583,7 +7012,8 @@
           "impressions": 40,
           "ctr": 0.15,
           "position": 5.4,
-          "captured_at": "2026-11-26T10:06:44.079+08:00"
+          "captured_at": "2026-12-10T11:13:16+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-12",
@@ -6591,7 +7021,8 @@
           "impressions": 38,
           "ctr": 0.10526315789473684,
           "position": 5.2,
-          "captured_at": "2026-11-26T10:06:44.079+08:00"
+          "captured_at": "2026-12-10T11:13:16+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-13",
@@ -6599,7 +7030,8 @@
           "impressions": 15,
           "ctr": 0.2,
           "position": 7.5,
-          "captured_at": "2026-11-26T10:06:44.079+08:00"
+          "captured_at": "2026-12-10T11:13:16+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-14",
@@ -6607,7 +7039,8 @@
           "impressions": 6,
           "ctr": 0.16666666666666666,
           "position": 7.0,
-          "captured_at": "2026-11-30T10:33:41.611+08:00"
+          "captured_at": "2026-12-10T11:13:16+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-15",
@@ -6615,7 +7048,8 @@
           "impressions": 22,
           "ctr": 0.045454545454545456,
           "position": 3.3,
-          "captured_at": "2026-12-01T10:35:28.117+08:00"
+          "captured_at": "2026-12-10T11:13:16+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-16",
@@ -6623,7 +7057,8 @@
           "impressions": 27,
           "ctr": 0.2222222222222222,
           "position": 4.4,
-          "captured_at": "2026-12-01T12:06:21.240+08:00"
+          "captured_at": "2026-12-10T11:13:16+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-17",
@@ -6631,7 +7066,8 @@
           "impressions": 30,
           "ctr": 0.1,
           "position": 5.1,
-          "captured_at": "2026-12-01T12:06:21.240+08:00"
+          "captured_at": "2026-12-10T11:13:16+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-18",
@@ -6639,7 +7075,8 @@
           "impressions": 43,
           "ctr": 0.023255813953488372,
           "position": 5.6,
-          "captured_at": "2026-12-04T10:51:35.202+08:00"
+          "captured_at": "2026-12-10T11:13:16+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-19",
@@ -6647,7 +7084,8 @@
           "impressions": 43,
           "ctr": 0.023255813953488372,
           "position": 6.5,
-          "captured_at": "2026-12-04T10:51:35.202+08:00"
+          "captured_at": "2026-12-10T11:13:16+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-20",
@@ -6655,7 +7093,8 @@
           "impressions": 32,
           "ctr": 0.03125,
           "position": 5.8,
-          "captured_at": "2026-12-04T10:51:35.202+08:00"
+          "captured_at": "2026-12-10T11:13:16+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-21",
@@ -6663,7 +7102,8 @@
           "impressions": 23,
           "ctr": 0.0,
           "position": 5.4,
-          "captured_at": "2026-12-04T10:51:35.202+08:00"
+          "captured_at": "2026-12-10T11:13:16+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-22",
@@ -6671,7 +7111,8 @@
           "impressions": 56,
           "ctr": 0.05357142857142857,
           "position": 7.5,
-          "captured_at": "2026-12-07T20:13:20+08:00"
+          "captured_at": "2026-12-10T11:13:16+08:00",
+          "capture_method": "verified_browser_table"
         },
         {
           "date": "2026-11-23",
@@ -6679,7 +7120,7 @@
           "impressions": 162,
           "ctr": 0.018518518518518517,
           "position": 8.0,
-          "captured_at": "2026-12-08T16:42:37+08:00",
+          "captured_at": "2026-12-10T11:13:16+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -6688,7 +7129,7 @@
           "impressions": 133,
           "ctr": 0.022556390977443608,
           "position": 8.1,
-          "captured_at": "2026-12-08T16:42:37+08:00",
+          "captured_at": "2026-12-10T11:13:16+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -6697,7 +7138,7 @@
           "impressions": 146,
           "ctr": 0.00684931506849315,
           "position": 6.2,
-          "captured_at": "2026-12-08T16:42:37+08:00",
+          "captured_at": "2026-12-10T11:13:16+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -6706,7 +7147,7 @@
           "impressions": 222,
           "ctr": 0.013513513513513514,
           "position": 12.5,
-          "captured_at": "2026-12-08T16:42:37+08:00",
+          "captured_at": "2026-12-10T11:13:16+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -6715,7 +7156,7 @@
           "impressions": 239,
           "ctr": 0.0041841004184100415,
           "position": 11.4,
-          "captured_at": "2026-12-08T16:42:37+08:00",
+          "captured_at": "2026-12-10T11:13:16+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -6724,7 +7165,7 @@
           "impressions": 388,
           "ctr": 0.0,
           "position": 11.3,
-          "captured_at": "2026-12-08T16:42:37+08:00",
+          "captured_at": "2026-12-10T11:13:16+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -6733,7 +7174,7 @@
           "impressions": 360,
           "ctr": 0.002777777777777778,
           "position": 10.7,
-          "captured_at": "2026-12-08T16:42:37+08:00",
+          "captured_at": "2026-12-10T11:13:16+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -6742,7 +7183,7 @@
           "impressions": 284,
           "ctr": 0.014084507042253521,
           "position": 8.5,
-          "captured_at": "2026-12-08T16:42:37+08:00",
+          "captured_at": "2026-12-10T11:13:16+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -6751,7 +7192,7 @@
           "impressions": 323,
           "ctr": 0.01238390092879257,
           "position": 12.0,
-          "captured_at": "2026-12-08T16:42:37+08:00",
+          "captured_at": "2026-12-10T11:13:16+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -6760,7 +7201,7 @@
           "impressions": 93,
           "ctr": 0.043010752688172046,
           "position": 5.6,
-          "captured_at": "2026-12-08T16:42:37+08:00",
+          "captured_at": "2026-12-10T11:13:16+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -6769,7 +7210,7 @@
           "impressions": 101,
           "ctr": 0.04950495049504951,
           "position": 5.5,
-          "captured_at": "2026-12-08T16:42:37+08:00",
+          "captured_at": "2026-12-10T11:13:16+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -6778,7 +7219,7 @@
           "impressions": 114,
           "ctr": 0.017543859649122806,
           "position": 5.4,
-          "captured_at": "2026-12-08T16:42:37+08:00",
+          "captured_at": "2026-12-10T11:13:16+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -6787,7 +7228,7 @@
           "impressions": 68,
           "ctr": 0.0,
           "position": 6.6,
-          "captured_at": "2026-12-08T16:42:37+08:00",
+          "captured_at": "2026-12-10T11:13:16+08:00",
           "capture_method": "verified_browser_table"
         },
         {
@@ -6796,7 +7237,16 @@
           "impressions": 168,
           "ctr": 0.005952380952380952,
           "position": 7.3,
-          "captured_at": "2026-12-08T16:42:37+08:00",
+          "captured_at": "2026-12-10T11:13:16+08:00",
+          "capture_method": "verified_browser_table"
+        },
+        {
+          "date": "2026-12-07",
+          "clicks": 3,
+          "impressions": 119,
+          "ctr": 0.025210084033613446,
+          "position": 7.1,
+          "captured_at": "2026-12-10T11:13:16+08:00",
           "capture_method": "verified_browser_table"
         }
       ]
