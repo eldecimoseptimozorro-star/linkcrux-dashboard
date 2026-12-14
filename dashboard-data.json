@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:41:58+08:00",
+  "generated_at": "2026-12-14T12:47:00+08:00",
   "site_url": "https://www.linkcrux.com/",
   "traffic_alerts": [
     {
@@ -6614,7 +6614,7 @@
     ]
   },
   "search": {
-    "generated_at": "2026-12-14T12:41:58+08:00",
+    "generated_at": "2026-12-14T12:47:00+08:00",
     "baidu_status": {
       "status": "success",
       "checked_at": "2026-12-14T12:32:17+08:00",
@@ -7288,7 +7288,7 @@
     ],
     "gsc_status": {
       "status": "success",
-      "checked_at": "2026-12-14T12:41:58+08:00",
+      "checked_at": "2026-12-14T12:46:59+08:00",
       "last_successful_capture_at": "2026-12-14T12:41:00+08:00",
       "data_through": "2026-12-12",
       "capture_method": "verified_browser_table"
@@ -7523,7 +7523,7 @@
           "impressions": 360,
           "ctr": 0.002777777777777778,
           "position": 10.7,
-          "captured_at": "2026-12-10T12:15:27+08:00",
+          "captured_at": "2026-12-14T12:41:00+08:00",
           "capture_method": "verified_browser_table"
         },
         {
