@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:55:56+08:00",
+  "generated_at": "2026-12-18T14:57:53+08:00",
   "site_url": "https://www.linkcrux.com/",
   "traffic_alerts": [
     {
@@ -6874,11 +6874,11 @@
     ]
   },
   "search": {
-    "generated_at": "2026-12-18T14:55:56+08:00",
+    "generated_at": "2026-12-18T14:57:53+08:00",
     "baidu_status": {
       "status": "success",
-      "checked_at": "2026-12-18T14:55:55+08:00",
-      "last_successful_capture_at": "2026-12-18T14:55:55+08:00"
+      "checked_at": "2026-12-18T14:57:52+08:00",
+      "last_successful_capture_at": "2026-12-18T14:57:52+08:00"
     },
     "baidu_daily": [
       {
@@ -7199,7 +7199,17 @@
         "clicks": 0,
         "impressions": 1,
         "ctr": 0.0,
-        "captured_at": "2026-12-18T14:55:55+08:00"
+        "captured_at": "2026-12-18T14:57:52+08:00"
+      },
+      {
+        "engine": "baidu",
+        "device": "pc",
+        "period": "day",
+        "date": "2026-12-11",
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": null,
+        "captured_at": "2026-12-18T14:57:52+08:00"
       },
       {
         "engine": "baidu",
@@ -7225,11 +7235,21 @@
         "engine": "baidu",
         "device": "pc",
         "period": "day",
+        "date": "2026-12-14",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "captured_at": "2026-12-18T14:57:52+08:00"
+      },
+      {
+        "engine": "baidu",
+        "device": "pc",
+        "period": "day",
         "date": "2026-12-15",
         "clicks": 0,
         "impressions": 0,
         "ctr": null,
-        "captured_at": "2026-12-18T14:55:55+08:00"
+        "captured_at": "2026-12-18T14:57:52+08:00"
       },
       {
         "engine": "baidu",
@@ -7239,7 +7259,7 @@
         "clicks": 0,
         "impressions": 0,
         "ctr": null,
-        "captured_at": "2026-12-18T14:55:55+08:00"
+        "captured_at": "2026-12-18T14:57:52+08:00"
       },
       {
         "engine": "baidu",
@@ -7249,7 +7269,7 @@
         "clicks": 0,
         "impressions": 3,
         "ctr": 0.0,
-        "captured_at": "2026-12-18T14:55:55+08:00"
+        "captured_at": "2026-12-18T14:57:52+08:00"
       }
     ],
     "baidu_period_snapshots": [
