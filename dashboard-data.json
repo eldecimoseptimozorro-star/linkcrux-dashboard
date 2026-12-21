@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:29:22+08:00",
+  "generated_at": "2026-12-21T09:36:14+08:00",
   "site_url": "https://www.linkcrux.com/",
   "traffic_alerts": [
     {
@@ -186,10 +186,10 @@
     "mode": "crm_verified_aggregate",
     "source_label": "销售易 CRM · 线上-官网",
     "date_start": "2026-10-14",
-    "date_end": "2026-12-10",
-    "data_as_of": "2026-12-10",
-    "imported_at": "2026-12-14T12:32:16+08:00",
-    "source_extracted_at": "2026-12-11T18:21:44+08:00",
+    "date_end": "2026-12-20",
+    "data_as_of": "2026-12-20",
+    "imported_at": "2026-12-21T09:36:14+08:00",
+    "source_extracted_at": "2026-12-21T09:32:50+08:00",
     "valid_stages": [
       "MQL",
       "SQL",
@@ -197,8 +197,8 @@
     ],
     "automatically_connected": false,
     "reconciliation": "crm_admin_inclusive_export_reconciled",
-    "calendar_days": 58,
-    "reported_day_count": 58,
+    "calendar_days": 68,
+    "reported_day_count": 68,
     "unlisted_day_count": 0,
     "qualification_basis": "按 CRM 创建日归档，有效性使用查询时的 MQL / SQL / OPP 阶段",
     "unlisted_dates_policy": "verified_complete_days_only",
@@ -498,6 +498,56 @@
         "date": "2026-12-10",
         "website": 0,
         "qualified": 0
+      },
+      {
+        "date": "2026-12-11",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-12",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-13",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-14",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-15",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-16",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-17",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-18",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-19",
+        "website": 0,
+        "qualified": 0
+      },
+      {
+        "date": "2026-12-20",
+        "website": 0,
+        "qualified": 0
       }
     ],
     "source_shares": [
@@ -511,7 +561,7 @@
       "website": 25,
       "earlier_uploads": 25
     },
-    "days_behind": 10
+    "days_behind": 0
   },
   "analysis_review": {
     "reviewed_on": "2026-11-24",
@@ -7061,7 +7111,7 @@
     ]
   },
   "search": {
-    "generated_at": "2026-12-21T09:29:22+08:00",
+    "generated_at": "2026-12-21T09:36:14+08:00",
     "baidu_status": {
       "status": "success",
       "checked_at": "2026-12-21T09:29:21+08:00",
