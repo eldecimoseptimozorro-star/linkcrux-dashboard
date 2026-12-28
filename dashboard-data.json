@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:43:47+08:00",
+  "generated_at": "2026-12-28T09:57:12+08:00",
   "site_url": "https://www.linkcrux.com/",
   "traffic_alerts": [
     {
@@ -246,7 +246,7 @@
     "date_start": "2026-10-14",
     "date_end": "2026-12-27",
     "data_as_of": "2026-12-27",
-    "imported_at": "2026-12-28T09:43:46+08:00",
+    "imported_at": "2026-12-28T09:57:01+08:00",
     "source_extracted_at": "2026-12-28T09:43:01+08:00",
     "valid_stages": [
       "MQL",
@@ -653,6 +653,14 @@
       "date": "2026-11-24",
       "website": 25,
       "earlier_uploads": 25
+    },
+    "recent_website_intake": {
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "total": 5,
+      "unassigned": 5,
+      "other_uploaders": 0,
+      "unassigned_qualified": 1
     },
     "days_behind": 0
   },
@@ -7659,7 +7667,7 @@
     ]
   },
   "search": {
-    "generated_at": "2026-12-28T09:43:47+08:00",
+    "generated_at": "2026-12-28T09:57:12+08:00",
     "baidu_status": {
       "status": "success",
       "checked_at": "2026-12-28T09:41:25+08:00",
